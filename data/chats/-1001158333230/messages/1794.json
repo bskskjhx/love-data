@@ -484,5 +484,10 @@
 {"id":994929,"date":1796137820,"from":955821087,"text":"说实话从内到外都差不多"},
 {"id":994930,"date":1796138450,"from":774181428,"text":"XM Firmware Updater 2.0 is live 🚀\n\nAfter months of work, https://xmfirmwareupdater.com runs on a completely new system:\n\nWebsite\n• New design with dark mode and Arabic\n• Pages for every device, version and firmware, kept up to date by the tracker\n• Search across devices, versions and system apps\n• ROM archive, security patch pages, and system app versions\n• Downloads on xmfwdl.com, with every mirror listed\n\nBehind it\n• One backend now feeds the site, this channel's posts, the Telegram bot and Discord\n• The updates tracker reads more sources, including carrier, enterprise and older builds\n• Firmware is still built automatically for every new release\n\nOld links keep working and redirect to their new pages. Found something broken? Tell us in the group.","ents":[["b",0,31],["url",58,29],["b",122,7],["url",374,10],["b",412,9],["a",754,5,"https://t.me/+UpJvnIucR4RYFnKY"]]},
 {"id":994931,"date":1796139814,"from":1794475072,"text":"下辈子不要进百度搜出来的医院\n\n可以这么说，你用Google、Bing、必应、搜狗、神马都比百度好。","ents":[["i",0,14]],"reply":{"id":994886,"from":724464237,"text":"百度弹出来的😅"}},
-{"id":994932,"date":1796140779,"from":5324653156,"text":"魏则西：对的","reply":{"id":994931,"from":1794475072,"text":"下辈子不要进百度搜出来的医院  可以这么说，你用Google、Bing、必应、搜狗、神马都比百度好。"}}
+{"id":994932,"date":1796140779,"from":5324653156,"text":"魏则西：对的","reply":{"id":994931,"from":1794475072,"text":"下辈子不要进百度搜出来的医院  可以这么说，你用Google、Bing、必应、搜狗、神马都比百度好。"}},
+{"id":994933,"date":1796146553,"from":1531093875,"svc":{"type":"join"}},
+{"id":994934,"date":1796146553,"from":609517172,"text":"Hey there micruha (\"⁧;(\", and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
+{"id":994935,"date":1796146562,"from":1531093875,"text":"Hello!"},
+{"id":994936,"date":1796146597,"from":1531093875,"text":"我需要從中國雲端下載一個文件，但它需要中國手機號碼，而我是外國人，請問有人知道有什麼解決辦法或可以幫幫我嗎？"},
+{"id":994937,"date":1796146663,"from":1531093875,"text":"https://pan.baidu.com/s/1bb3-NCa3tasTrzDmVOEMZA?pwd=king\nOr\nhttps://pan.quark.cn/s/0c280e26b00f","ents":[["url",0,56],["url",60,35]],"edit":1796146693,"reply":{"id":994936,"from":1531093875,"text":"我需要從中國雲端下載一個文件，但它需要中國手機號碼，而我是外國人，請問有人知道有什麼解決辦法或可以幫幫我嗎？"}}
 ]
