@@ -65,5 +65,9 @@
 {"id":994507,"date":1796094276,"from":891951610,"text":"施舍你点低频DSS给寄4好了"},
 {"id":994508,"date":1796094284,"from":891951610,"media":{"type":"sticker","size":8400,"mime":"image/webp","w":512,"h":400,"emoji":"🙂","file":"chats/-1001158333230/media/2026-12/994400/994508.webp"}},
 {"id":994509,"date":1796094883,"from":331875747,"media":{"type":"photo","w":1164,"h":2560,"size":260560,"file":"chats/-1001158333230/media/2026-12/994400/994509.jpg"}},
-{"id":994510,"date":1796094889,"from":331875747,"text":"这也能涨价？一周只送4积分"}
+{"id":994510,"date":1796094889,"from":331875747,"text":"这也能涨价？一周只送4积分"},
+{"id":994511,"date":1796095664,"from":1794475072,"text":"不是","reply":{"id":994430,"from":5802487999,"text":"不就是5GA简称5A吗"}},
+{"id":994512,"date":1796095698,"from":1794475072,"text":"我倒是有官方的声明，但官方没有直接回应","reply":{"id":994435,"from":331875747,"text":"它们的引用资料都是国内媒体报道，感觉已经被污染了"}},
+{"id":994513,"date":1796095723,"from":1794475072,"text":"https://consumer.huawei.com/cn/support/content/zh-cn16081318/","ents":[["url",0,61]],"media":{"type":"webpage","url":"https://consumer.huawei.com/cn/support/content/zh-cn16081318","site":"Huawei","title":"华为5A相关问题汇总 | 华为官网","desc":"华为官网提供手机、平板、笔记本、智慧屏、智能穿戴等产品常见故障问题解答和使用技巧, 查看更多'华为5A相关问题汇总'相关信息."}},
+{"id":994514,"date":1796095762,"from":7792122255,"text":"我早发过了","media":{"type":"photo","w":1041,"h":475,"size":74073,"file":"chats/-1001158333230/media/2026-12/994400/994514.jpg"},"reply":{"id":994513,"from":1794475072,"text":"https://consumer.huawei.com/cn/support/content/zh-cn16081318/"}}
 ]
