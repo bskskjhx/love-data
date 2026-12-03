@@ -206,5 +206,7 @@
 {"id":995655,"date":1796315153,"from":648749719,"text":"酷态科不是被爆了吗","reply":{"id":995654,"from":6948784790,"text":"酷态科一百六十三"}},
 {"id":995656,"date":1796315287,"from":7475026396,"text":"张小龙直接做了套全新UI 小程序都适配了","media":{"type":"photo","w":879,"h":1280,"size":36887,"file":"chats/-1001158333230/media/2026-12/995600/995656.jpg"},"group":"14370522297727901","fwd":{"name":"XinYu Tao","date":1796315046}},
 {"id":995657,"date":1796315287,"from":7475026396,"media":{"type":"photo","w":879,"h":1280,"size":90389,"file":"chats/-1001158333230/media/2026-12/995600/995657.jpg"},"group":"14370522297727901","fwd":{"name":"XinYu Tao","date":1796315046}},
-{"id":995658,"date":1796315593,"from":5207934356,"text":"No deleted account found from 3568 scanned users from this group 🚫👻","ents":[["code",30,4]]}
+{"id":995658,"date":1796315593,"from":5207934356,"text":"No deleted account found from 3568 scanned users from this group 🚫👻","ents":[["code",30,4]]},
+{"id":995659,"date":1796315705,"from":6948784790,"text":"你看这个就懂了","media":{"type":"photo","w":2560,"h":1262,"size":267269,"file":"chats/-1001158333230/media/2026-12/995600/995659.jpg"},"reply":{"id":995655,"from":648749719,"text":"酷态科不是被爆了吗"}},
+{"id":995660,"date":1796316110,"from":648749719,"text":"所以很尴尬能买的也就 15 号，但是 15 号价格两百多","reply":{"id":995659,"from":6948784790,"text":"[图片] 你看这个就懂了"}}
 ]
