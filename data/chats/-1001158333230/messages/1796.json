@@ -174,5 +174,14 @@
 {"id":995622,"date":1796311416,"from":7792122255,"media":{"type":"photo","w":1080,"h":2374,"size":55555,"file":"chats/-1001158333230/media/2026-12/995600/995622.jpg"},"group":"14370491328910581"},
 {"id":995623,"date":1796311570,"from":1794475072,"media":{"type":"video","size":2553175,"mime":"video/mp4","w":582,"h":1280,"dur":17,"file":"chats/-1001158333230/media/2026-12/995600/995623.mp4","thumb":"chats/-1001158333230/media/2026-12/995600/995623_thumb.jpg"}},
 {"id":995624,"date":1796311612,"from":7792122255,"text":"一天天的总会遇到奇奇怪怪的问题","fwd":{"name":"𝖃𝖆𝖛𝖎𝖊𝖗 𝕭𝖑𝖆𝖈𝖐𝖙𝖍𝖔𝖗𝖓","date":1796311349}},
-{"id":995625,"date":1796311616,"from":7792122255,"text":"没招"}
+{"id":995625,"date":1796311616,"from":7792122255,"text":"没招"},
+{"id":995626,"date":1796311774,"from":1794475072,"text":"跳转链：\nhttps://share.google/pFhw3hyACUw4xb7P4 → https://www.google.com/share.google?q=pFhw3hyACUw4xb7P4 → https://play.google.com/store/apps/editorial?id=mc_apps_cmp_bestof2026_apps_hub_fcp&hl=zh&source=sh/x/wtr/m1/0&kgs=65f1ef0fed25b577&utm_source=sh/x/wtr/m1/0","ents":[["url",5,38],["url",46,55],["url",104,156]]},
+{"id":995627,"date":1796311789,"from":1794475072,"text":"这边只能建议自查跳转链的情况了"},
+{"id":995628,"date":1796311829,"from":7792122255,"text":"难绷"},
+{"id":995629,"date":1796311909,"from":7792122255,"text":"三个都不行"},
+{"id":995630,"date":1796311928,"from":1794475072,"text":"curl -v看看"},
+{"id":995631,"date":1796311934,"from":1794475072,"text":"看起来是网络问题"},
+{"id":995632,"date":1796312063,"from":7792122255,"text":"不可能是网络问题"},
+{"id":995633,"date":1796312069,"from":7792122255,"text":"用无痕模式可以打开"},
+{"id":995634,"date":1796312113,"from":1794475072,"text":"那……只可能是账户的问题了，这和客户端也打不开能对上"}
 ]
