@@ -11,5 +11,13 @@
 {"id":996528,"date":1796480994,"from":648806410,"text":"可","reply":{"id":996525,"from":5799965478,"text":"另外能不能pm下 问几个问题（"}},
 {"id":996529,"date":1796480999,"from":648806410,"text":"89xx都行","reply":{"id":996524,"from":5799965478,"text":"这个是只适用于8ee6的吗？"}},
 {"id":996530,"date":1796481003,"from":648806410,"text":"别的不行"},
-{"id":996531,"date":1796481377,"from":8603244459,"text":"msm8976呢","reply":{"id":996529,"from":648806410,"text":"89xx都行"}}
+{"id":996531,"date":1796481377,"from":8603244459,"text":"msm8976呢","reply":{"id":996529,"from":648806410,"text":"89xx都行"}},
+{"id":996532,"date":1796481500,"from":5799965478,"text":"https://github.com/XingChenRS/qc-hawi-customloader 这个吗","ents":[["url",0,50]],"media":{"type":"webpage","url":"https://github.com/XingChenRS/qc-hawi-customloader","site":"GitHub","title":"GitHub - XingChenRS/qc-hawi-customloader: Customize the boot chain on any hawi device","desc":"Customize the boot chain on any hawi device. Contribute to XingChenRS/qc-hawi-customloader development by creating an account on GitHub."},"fwd":{"name":"Admire","date":1796481370}},
+{"id":996533,"date":1796481509,"from":5799965478,"text":"那玩意有别的洞呢","reply":{"id":996531,"from":8603244459,"text":"msm8976呢"}},
+{"id":996534,"date":1796481533,"from":8603244459,"text":"应该是","reply":{"id":996532,"from":5799965478,"text":"https://github.com/XingChenRS/qc-hawi-customloader 这个吗"}},
+{"id":996535,"date":1796481572,"from":9141056466,"text":"/prpr@MlgmXyysd","ents":[["cmd",0,15]]},
+{"id":996536,"date":1796481573,"from":400911764,"text":"| ω・`)","reply":{"id":996535,"from":9141056466,"text":"/prpr@MlgmXyysd"}},
+{"id":996538,"date":1796481593,"from":400911764,"text":"| ω・`)","reply":{"id":996537}},
+{"id":996539,"date":1796481688,"from":470460877,"text":"搞明白怎么重新分区了。","media":{"type":"photo","w":856,"h":804,"size":152384,"file":"chats/-1001158333230/media/2026-12/996400/996539.jpg"}},
+{"id":996540,"date":1796481713,"from":470460877,"text":"OPPO F11的system比OPPO A9大1.5GB，需要重新分区"}
 ]
