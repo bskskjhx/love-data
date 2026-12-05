@@ -169,5 +169,8 @@
 {"id":996149,"date":1796434499,"from":594317380,"text":"只是没人提交新数据了"},
 {"id":996150,"date":1796434630,"from":594317380,"text":"https://download.bsbsb.top/database.zip","ents":[["url",0,39]]},
 {"id":996152,"date":1796434893,"from":7792122255,"media":{"type":"sticker","size":14610,"mime":"image/webp","w":512,"h":512,"emoji":"😇","file":"chats/-1001158333230/media/2026-12/996000/996152.webp"}},
-{"id":996153,"date":1796435062,"from":594317380,"text":"哦我操，name not resolved"}
+{"id":996153,"date":1796435062,"from":594317380,"text":"哦我操，name not resolved"},
+{"id":996154,"date":1796435097,"from":594317380,"media":{"type":"file","size":69395757,"mime":"application/zip","name":"database.zip","skip":"size"}},
+{"id":996155,"date":1796435098,"from":594317380,"text":"手动发一下吧"},
+{"id":996156,"date":1796435530,"from":5799965478,"text":"喵"}
 ]
