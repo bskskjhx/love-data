@@ -184,5 +184,12 @@
 {"id":996716,"date":1796494567,"from":331875747,"text":"羡慕"},
 {"id":996717,"date":1796494731,"from":331875747,"text":"类原生开不了SoftSIM"},
 {"id":996719,"date":1796494855,"from":6948784790,"text":"话说用来充笔电如何","reply":{"id":995670,"from":648749719,"text":"一年使用充电宝的次数，一只手都能数得过来"}},
-{"id":996720,"date":1796494928,"from":331875747,"text":"笔电支持大功率PD就行"}
+{"id":996720,"date":1796494928,"from":331875747,"text":"笔电支持大功率PD就行"},
+{"id":996721,"date":1796499231,"from":8692037475,"svc":{"type":"join"}},
+{"id":996722,"date":1796499231,"from":609517172,"text":"Hey there 王洪文, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?","reacts":[["😨",2]]},
+{"id":996723,"date":1796499810,"from":8692037475,"svc":{"type":"join"}},
+{"id":996724,"date":1796499811,"from":609517172,"text":"Hey there 王洪文, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?","reacts":[["😱",2]]},
+{"id":996725,"date":1796500249,"from":8784524222,"svc":{"type":"join"}},
+{"id":996726,"date":1796500249,"from":609517172,"text":"Hey there Mark, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
+{"id":996727,"date":1796500301,"from":8784524222,"text":"【日十万量长期寻一手 API 稳定上游源头直供】支持公户更好（可以对公+开发票优先）\n诚寻 Claude（官转 / Max / Bedrock / Vertex）、OpenAI / Codex、Gemini、Kiro 一手源头通道或自有号池\n要求：不降智、高并发稳定、支持先测后放量、价格有优势，长期合作结款痛快（拒二道贩子加价转手）\n有稳定一手货源的老板请直接私聊主号 @nazale123，带上模型与报价，合适直接开测起量","ents":[["mention",186,10]]}
 ]
