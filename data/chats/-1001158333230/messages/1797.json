@@ -302,7 +302,7 @@
 {"id":996301,"date":1796454006,"from":1312105710,"text":"怕不是bug价"},
 {"id":996304,"date":1796454421,"from":9141056466,"text":"我电脑中了67病毒","edit":1796454430},
 {"id":996306,"date":1796454945,"from":9141056466,"text":"它问我20+20+20+7等于多少"},
-{"id":996309,"date":1796455520,"from":-1001231173515,"text":"小米 18 Pro / 18 Pro Max 399\n一加 16（免申请深度测试） 200\n上述机型可以远程解锁 bl，有意私","fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1796455517},"reacts":[["❤‍🔥",24],["🤡",10]],"views":1653},
+{"id":996309,"date":1796455520,"from":-1001231173515,"text":"小米 18 Pro / 18 Pro Max 399\n一加 16（免申请深度测试） 200\n上述机型可以远程解锁 bl，有意私","fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1796455517},"reacts":[["❤‍🔥",24],["🤡",10]],"views":1665},
 {"id":996310,"date":1796455539,"from":8301574622,"text":"这么快","reply":{"id":996309,"from":-1001231173515,"text":"小米 18 Pro / 18 Pro Max 399 一加 16（免申请深度测试） 200 上述机型可以远程解锁 bl，有意私"}},
 {"id":996311,"date":1796455548,"from":2036109480,"svc":{"type":"join"}},
 {"id":996312,"date":1796455551,"from":2036109480,"text":"手机还没捂热就开锁","reply":{"id":996309,"from":-1001231173515,"text":"小米 18 Pro / 18 Pro Max 399 一加 16（免申请深度测试） 200 上述机型可以远程解锁 bl，有意私"}},
@@ -487,5 +487,6 @@
 {"id":996504,"date":1796479021,"from":470460877,"text":"我对整海外版系统的兴趣远远大于linux"},
 {"id":996505,"date":1796479045,"from":579097540,"text":"https://github.com/MisaZhu/ewokos/blob/master/README.zh.md\n\n这个近些天吹上天的能刷吗？","ents":[["url",0,58]],"media":{"type":"webpage","url":"https://github.com/MisaZhu/ewokos/blob/master/README.zh.md","site":"GitHub","title":"ewokos/README.zh.md at master · MisaZhu/ewokos","desc":"A microkernel os for edge computing and AI, well ported on many platforms - MisaZhu/ewokos"},"reply":{"id":996496,"from":470460877,"text":"所以有适配吗"}},
 {"id":996506,"date":1796479085,"from":579097540,"text":"https://www.36kr.com/p/4098646793979145","ents":[["url",0,39]],"media":{"type":"webpage","url":"https://36kr.com/p/4098646793979145","site":"36氪","title":"屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了","desc":"高通、博通也没躲过"}},
-{"id":996507,"date":1796479297,"from":9141056466,"text":"之前看到过一个用Linux手机的，他是这么用安卓应用的：再在里面装个LineageOS😂"}
+{"id":996507,"date":1796479297,"from":9141056466,"text":"之前看到过一个用Linux手机的，他是这么用安卓应用的：再在里面装个LineageOS😂"},
+{"id":996508,"date":1796479310,"from":470460877,"text":"我给lancelot这么折腾过","reply":{"id":996507,"from":9141056466,"text":"之前看到过一个用Linux手机的，他是这么用安卓应用的：再在里面装个LineageOS😂"}}
 ]
