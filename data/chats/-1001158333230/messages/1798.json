@@ -160,5 +160,7 @@
 {"id":996691,"date":1796489824,"from":438075152,"text":"/dev/block/by-name/keymaster"},
 {"id":996692,"date":1796489845,"from":9141056466,"text":"我好累，好累"},
 {"id":996693,"date":1796489871,"from":9141056466,"text":"/prpr@kotomei_bot","ents":[["cmd",0,17]]},
-{"id":996694,"date":1796489873,"from":400911764,"text":"( >  < )","reply":{"id":996693,"from":9141056466,"text":"/prpr@kotomei_bot"}}
+{"id":996694,"date":1796489873,"from":400911764,"text":"( >  < )","reply":{"id":996693,"from":9141056466,"text":"/prpr@kotomei_bot"}},
+{"id":996696,"date":1796490163,"from":5330035025,"svc":{"type":"join"}},
+{"id":996697,"date":1796490163,"from":609517172,"text":"Hey there Appelez-moi, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"}
 ]
