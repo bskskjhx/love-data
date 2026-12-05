@@ -488,5 +488,7 @@
 {"id":996505,"date":1796479045,"from":579097540,"text":"https://github.com/MisaZhu/ewokos/blob/master/README.zh.md\n\n这个近些天吹上天的能刷吗？","ents":[["url",0,58]],"media":{"type":"webpage","url":"https://github.com/MisaZhu/ewokos/blob/master/README.zh.md","site":"GitHub","title":"ewokos/README.zh.md at master · MisaZhu/ewokos","desc":"A microkernel os for edge computing and AI, well ported on many platforms - MisaZhu/ewokos"},"reply":{"id":996496,"from":470460877,"text":"所以有适配吗"}},
 {"id":996506,"date":1796479085,"from":579097540,"text":"https://www.36kr.com/p/4098646793979145","ents":[["url",0,39]],"media":{"type":"webpage","url":"https://36kr.com/p/4098646793979145","site":"36氪","title":"屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了","desc":"高通、博通也没躲过"}},
 {"id":996507,"date":1796479297,"from":9141056466,"text":"之前看到过一个用Linux手机的，他是这么用安卓应用的：再在里面装个LineageOS😂"},
-{"id":996508,"date":1796479310,"from":470460877,"text":"我给lancelot这么折腾过","reply":{"id":996507,"from":9141056466,"text":"之前看到过一个用Linux手机的，他是这么用安卓应用的：再在里面装个LineageOS😂"}}
+{"id":996508,"date":1796479310,"from":470460877,"text":"我给lancelot这么折腾过","reply":{"id":996507,"from":9141056466,"text":"之前看到过一个用Linux手机的，他是这么用安卓应用的：再在里面装个LineageOS😂"}},
+{"id":996509,"date":1796479987,"from":23545593,"svc":{"type":"join"}},
+{"id":996510,"date":1796479987,"from":609517172,"text":"Hey there Muhendis iletişim, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"}
 ]
