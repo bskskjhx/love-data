@@ -236,5 +236,6 @@
 {"id":997324,"date":1796581228,"from":648806410,"text":"手机只认 HTTPS 吗","reply":{"id":997320,"from":1089608637,"text":"推进到DeviceReg 连接到自定义服务器，但是手机不发HTTP请求 也死了"}},
 {"id":997325,"date":1796581244,"from":648806410,"text":"用阿三根证书呢"},
 {"id":997326,"date":1796581248,"from":648806410,"media":{"type":"sticker","size":247815,"mime":"video/webm","w":512,"h":512,"dur":1,"emoji":"0️⃣","file":"chats/-1001158333230/media/2026-12/997200/997326.webm"}},
-{"id":997327,"date":1796581657,"from":1089608637,"text":"不知道有没有Fingerprint Pinning","reply":{"id":997325,"from":648806410,"text":"用阿三根证书呢"}}
+{"id":997327,"date":1796581657,"from":1089608637,"text":"不知道有没有Fingerprint Pinning","reply":{"id":997325,"from":648806410,"text":"用阿三根证书呢"}},
+{"id":997328,"date":1796583168,"from":-1001231173515,"text":"SOTER 已成功修复（无模块）","media":{"type":"photo","w":1175,"h":2560,"size":215492,"file":"chats/-1001158333230/media/2026-12/997200/997328.jpg"},"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1796583164},"views":1}
 ]
