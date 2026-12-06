@@ -25,7 +25,7 @@
 {"id":996543,"date":1796482101,"from":609517172,"text":"Hey there Colton, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
 {"id":996544,"date":1796482432,"from":9141056466,"text":"我现在免费听歌，感觉比发烧友优越怎么办"},
 {"id":996545,"date":1796482591,"from":9141056466,"text":"用网易云的都是素质品味修养都很高的人"},
-{"id":996546,"date":1796482637,"from":850548328,"text":"根据提示，我已经完成解锁。","reacts":[["👍",1]],"reply":{"id":996514,"from":-1001231173515,"text":"【如何为高通8e6&8ee6设备解锁BL SM89XX漏洞讲解】 https://www.bilibili.com/video/BV1VdCwzREUX/"}},
+{"id":996546,"date":1796482637,"from":850548328,"text":"根据提示，我已经完成解锁。","reacts":[["👍",2]],"reply":{"id":996514,"from":-1001231173515,"text":"【如何为高通8e6&8ee6设备解锁BL SM89XX漏洞讲解】 https://www.bilibili.com/video/BV1VdCwzREUX/"}},
 {"id":996547,"date":1796482747,"from":9141056466,"text":"还有用apple music外区的","reply":{"id":996545,"from":9141056466,"text":"用网易云的都是素质品味修养都很高的人"}},
 {"id":996548,"date":1796482754,"from":8603244459,"text":"？离谱","reply":{"id":996540,"from":470460877,"text":"OPPO F11的system比OPPO A9大1.5GB，需要重新分区"}},
 {"id":996549,"date":1796482773,"from":9141056466,"text":"Spotify我给到拉完了"},
@@ -151,7 +151,7 @@
 {"id":996680,"date":1796488908,"from":470460877,"text":"国际版oppo商店画风有点不对"},
 {"id":996681,"date":1796488990,"from":470460877,"media":{"type":"photo","w":1920,"h":2560,"size":539809,"file":"chats/-1001158333230/media/2026-12/996600/996681.jpg"}},
 {"id":996682,"date":1796489059,"from":594317380,"text":"总的来说就是又没校验","reply":{"id":996677,"from":438075152,"text":"我甚至都没看懂，两个img也不知所谓"}},
-{"id":996684,"date":1796489177,"from":594317380,"text":"8E TA 固件没检查 Key 必须是 TEE 生成，8E5 efisp 分区没校验，8EE6 TZ 没检查完整性","edit":1796489212},
+{"id":996684,"date":1796489177,"from":594317380,"text":"8E TA 固件没检查 Key 必须是 TEE 生成，8E5 efisp 分区没校验，8EE6 TZ 没检查完整性","edit":1796517271,"reacts":[["😁",1]]},
 {"id":996685,"date":1796489207,"from":470460877,"text":"从OPPO服务器下载系统更新包速度慢死人"},
 {"id":996686,"date":1796489218,"from":470460877,"text":"跟我手机没关系，我从google play下载就飞快"},
 {"id":996687,"date":1796489245,"from":470460877,"text":"更新完之后，打算看看如果把md1img替换回国行会发生什么"},
@@ -209,5 +209,7 @@
 {"id":996743,"date":1796514887,"from":707953138,"text":"我还以为用iPhone duo呢"},
 {"id":996744,"date":1796516074,"from":8784524222,"text":"【日十万量长期寻一手 API 稳定上游源头直供】支持公户更好（可以对公+开发票优先）\n诚寻 Claude（官转 / Max / Bedrock / Vertex）、OpenAI / Codex、Gemini、Kiro 一手源头通道或自有号池\n要求：不降智、高并发稳定、支持先测后放量、价格有优势，长期合作结款痛快（拒二道贩子加价转手）\n有稳定一手货源的老板请直接私聊主号 @nazale123，带上模型与报价，合适直接开测起量","ents":[["mention",186,10]]},
 {"id":996745,"date":1796516164,"from":8786628003,"svc":{"type":"join"}},
-{"id":996746,"date":1796516164,"from":609517172,"text":"Hey there Nya~, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"}
+{"id":996746,"date":1796516164,"from":609517172,"text":"Hey there Nya~, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
+{"id":996747,"date":1796517365,"from":5799965478,"text":"8e那个是keymaster基础上支持keymint时的残留问题吧……后来8e5换kmr重构没事了\n8e5那个可以说是为了gbl做准备\n8e6这鬼东西我不明白怎么能这么傻逼啊","reply":{"id":996684,"from":594317380,"text":"8E TA 固件没检查 Key 必须是 TEE 生成，8E5 efisp 分区没校验，8EE6 TZ 没检查完整性"}},
+{"id":996748,"date":1796517456,"from":5207934356,"text":"No deleted account found from 3576 scanned users from this group 🚫👻","ents":[["code",30,4]]}
 ]
