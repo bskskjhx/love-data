@@ -360,5 +360,8 @@
 {"id":996909,"date":1796536904,"from":5287285590,"text":"你自己弄就完事了"},
 {"id":996910,"date":1796538003,"from":9141056466,"text":"腻害","reply":{"id":996837,"from":6511179108,"text":"微信和x不同"}},
 {"id":996911,"date":1796538055,"from":331875747,"text":"目前Gemini的图生成还是不如ChatGPT"},
-{"id":996912,"date":1796538135,"from":9141056466,"text":"和banana比呢","reply":{"id":996911,"from":331875747,"text":"目前Gemini的图生成还是不如ChatGPT"}}
+{"id":996912,"date":1796538135,"from":9141056466,"text":"和banana比呢","reply":{"id":996911,"from":331875747,"text":"目前Gemini的图生成还是不如ChatGPT"}},
+{"id":996913,"date":1796540380,"from":9232664009,"svc":{"type":"join"}},
+{"id":996914,"date":1796540380,"from":609517172,"text":"Hey there Andrew, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
+{"id":996915,"date":1796540421,"from":9232664009,"text":"【日十万量长期寻一手 API 稳定上游源头直供】支持公户更好（可以对公+开发票优先）\n诚寻 Claude（官转 / Max / Bedrock / Vertex）、OpenAI / Codex、Gemini、Kiro 一手源头通道或自有号池\n要求：不降智、高并发稳定、支持先测后放量、价格有优势，长期合作结款痛快（拒二道贩子加价转手）\n有稳定一手货源的老板请直接私聊主号 @nazale123，带上模型与报价，合适直接开测起量","ents":[["mention",186,10]]}
 ]
