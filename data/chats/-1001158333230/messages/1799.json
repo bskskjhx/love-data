@@ -153,9 +153,9 @@
 {"id":997238,"date":1796575830,"from":5583305498,"text":"M6 也挺好，我 Mac mini 是 M6"},
 {"id":997239,"date":1796575850,"from":5532268876,"text":"要不然就是TZ Kernel ACE，这样力气更大","reply":{"id":997226,"from":5532268876,"text":"如果真是那这漏洞力气有点太大了"}},
 {"id":997240,"date":1796575851,"from":9141056466,"text":"m78🤨🤨🤨"},
-{"id":997241,"date":1796576179,"from":9141056466,"text":"fuck windows","fwd":{"name":"just for fun","date":1796575655}},
-{"id":997242,"date":1796576179,"from":9141056466,"text":"android shit","fwd":{"name":"just for fun","date":1796575680}},
-{"id":997243,"date":1796576180,"from":9141056466,"text":"apple sucks","fwd":{"name":"just for fun","date":1796575687}},
+{"id":997241,"date":1796576179,"from":9141056466,"text":"fuck windows","fwd":{"name":"已注销账号","date":1796575655}},
+{"id":997242,"date":1796576179,"from":9141056466,"text":"android shit","fwd":{"name":"已注销账号","date":1796575680}},
+{"id":997243,"date":1796576180,"from":9141056466,"text":"apple sucks","fwd":{"name":"已注销账号","date":1796575687}},
 {"id":997244,"date":1796576275,"from":5583305498,"text":"you keep trolling even during midnight bro"},
 {"id":997245,"date":1796576281,"from":5583305498,"text":"respect"},
 {"id":997246,"date":1796576348,"from":9141056466,"text":"此前，科技圈无序混沌，但尊贵的jff，这位神创造了科技圈至高无上的法则科技圣经","ents":[["i",15,3],["i",35,4]]},
@@ -207,5 +207,6 @@
 {"id":997295,"date":1796577391,"from":955821087,"text":"要是他们有自动枪就不会有此下场了","reply":{"id":997293,"from":1526182805,"text":"說要去大溪地也只有15美元又25美分"}},
 {"id":997296,"date":1796577417,"from":955821087,"media":{"type":"sticker","size":233788,"mime":"video/webm","w":512,"h":512,"dur":3,"emoji":"🌟","file":"chats/-1001158333230/media/2026-12/997200/997296.webm"}},
 {"id":997297,"date":1796577604,"from":9141056466,"text":"但从现在开始去理解那些由伟大的人所说出的伟大的话吧，你终会理解其中的深意，而科技末日来临的那一天，伟大的jff会再次出现……","ents":[["i",52,3]],"reply":{"id":997243,"from":9141056466,"text":"apple sucks"}},
-{"id":997298,"date":1796577748,"from":9141056466,"text":"RIP\njust for fun\n2026.6.22 - 2026.12.7"}
+{"id":997298,"date":1796577748,"from":9141056466,"text":"RIP\njust for fun\n2026.6.22 - 2026.12.7"},
+{"id":997299,"date":1796577870,"from":9141056466,"text":"@SanYueHuaKai @HikariCalyx tgymxr 白白白白，非常感谢你们曾经和jff聊天，即使你们可能并不在意，但jff会记住的，毕业了。","ents":[["mention",0,13],["mention",14,12],["mname",27,6,868035986]]}
 ]
