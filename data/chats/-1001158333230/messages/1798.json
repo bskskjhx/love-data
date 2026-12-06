@@ -491,5 +491,12 @@
 {"id":997059,"date":1796570070,"from":648806410,"text":"提取rkp","reply":{"id":997056,"from":864665262,"text":"8e这个有什么玩法吗"}},
 {"id":997061,"date":1796570261,"from":856785896,"text":"说起来老手机有哪些能提取keybox的"},
 {"id":997062,"date":1796570391,"from":9141056466,"text":"批站真垃圾啊"},
-{"id":997063,"date":1796571375,"from":470460877,"text":"https://github.com/faisal313/keybox-extractor-mtk\n找个MTK的机器提取","ents":[["url",0,49]],"media":{"type":"webpage","url":"https://github.com/faisal313/keybox-extractor-mtk","site":"GitHub","title":"GitHub - faisal313/keybox-extractor-mtk","desc":"Contribute to faisal313/keybox-extractor-mtk development by creating an account on GitHub."},"reacts":[["👍",1]],"reply":{"id":997061,"from":856785896,"text":"说起来老手机有哪些能提取keybox的"}}
+{"id":997063,"date":1796571375,"from":470460877,"text":"https://github.com/faisal313/keybox-extractor-mtk\n找个MTK的机器提取","ents":[["url",0,49]],"media":{"type":"webpage","url":"https://github.com/faisal313/keybox-extractor-mtk","site":"GitHub","title":"GitHub - faisal313/keybox-extractor-mtk","desc":"Contribute to faisal313/keybox-extractor-mtk development by creating an account on GitHub."},"reacts":[["👍",1]],"reply":{"id":997061,"from":856785896,"text":"说起来老手机有哪些能提取keybox的"}},
+{"id":997064,"date":1796571827,"from":864665262,"text":"小米没法提吧，好像提取不了一点","reply":{"id":997059,"from":648806410,"text":"提取rkp"}},
+{"id":997065,"date":1796571869,"from":856785896,"text":"这东西要解开bl的mtk机器","reply":{"id":997063,"from":470460877,"text":"https://github.com/faisal313/keybox-extractor-mtk 找个MTK的机器提取"}},
+{"id":997066,"date":1796571875,"from":856785896,"text":"好像没啥选择吧"},
+{"id":997067,"date":1796571881,"from":648806410,"text":"具体机型不太清楚","reply":{"id":997064,"from":864665262,"text":"小米没法提吧，好像提取不了一点"}},
+{"id":997068,"date":1796571895,"from":470460877,"text":"MT67xx时代的机器","reply":{"id":997066,"from":856785896,"text":"好像没啥选择吧"}},
+{"id":997069,"date":1796571896,"from":648806410,"text":"甚至同一个机型有的人能提有的人不能提"},
+{"id":997070,"date":1796571897,"from":648806410,"media":{"type":"sticker","size":249993,"mime":"video/webm","w":512,"h":512,"dur":2,"emoji":"0️⃣","file":"chats/-1001158333230/media/2026-12/997000/997070.webm"}}
 ]
