@@ -237,7 +237,7 @@
 {"id":997325,"date":1796581244,"from":648806410,"text":"用阿三根证书呢"},
 {"id":997326,"date":1796581248,"from":648806410,"media":{"type":"sticker","size":247815,"mime":"video/webm","w":512,"h":512,"dur":1,"emoji":"0️⃣","file":"chats/-1001158333230/media/2026-12/997200/997326.webm"}},
 {"id":997327,"date":1796581657,"from":1089608637,"text":"不知道有没有Fingerprint Pinning","reply":{"id":997325,"from":648806410,"text":"用阿三根证书呢"}},
-{"id":997328,"date":1796583168,"from":-1001231173515,"text":"SOTER 已成功修复（无模块）","media":{"type":"photo","w":1175,"h":2560,"size":215492,"file":"chats/-1001158333230/media/2026-12/997200/997328.jpg"},"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1796583164},"reacts":[["😁",28],["❤",3]],"views":2076},
+{"id":997328,"date":1796583168,"from":-1001231173515,"text":"SOTER 已成功修复（无模块）","media":{"type":"photo","w":1175,"h":2560,"size":215492,"file":"chats/-1001158333230/media/2026-12/997200/997328.jpg"},"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1796583164},"reacts":[["😁",28],["❤",3]],"views":2084},
 {"id":997329,"date":1796583420,"from":23545593,"svc":{"type":"join"}},
 {"id":997330,"date":1796583420,"from":609517172,"text":"Hey there Muhendis iletişim, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
 {"id":997331,"date":1796583551,"from":9244579484,"svc":{"type":"join"}},
@@ -285,7 +285,7 @@
 {"id":997376,"date":1796610315,"from":880075932,"text":"中兴"},
 {"id":997377,"date":1796610821,"from":5532268876,"text":"都TA ACE了还有什么是做不到的吗","reply":{"id":997328,"from":-1001231173515,"text":"[图片] SOTER 已成功修复（无模块）"}},
 {"id":997378,"date":1796610839,"from":5532268876,"text":"想要可以直接给Keybox/Passkey掏出来了都","reply":{"id":997328,"from":-1001231173515,"text":"[图片] SOTER 已成功修复（无模块）"}},
-{"id":997379,"date":1796611071,"from":9283649929,"media":{"type":"photo","w":588,"h":1280,"size":51454,"file":"chats/-1001158333230/media/2026-12/997200/997379.jpg"},"fwd":{"name":"Donald J. Trump","date":1796576116}},
+{"id":997379,"date":1796611071,"from":9283649929,"media":{"type":"photo","w":588,"h":1280,"size":51454,"file":"chats/-1001158333230/media/2026-12/997200/997379.jpg"},"fwd":{"name":"豆奶","date":1796576116}},
 {"id":997380,"date":1796611084,"from":9283649929,"media":{"type":"sticker","size":53622,"mime":"image/webp","w":512,"h":512,"emoji":"🥱","file":"chats/-1001158333230/media/2026-12/997200/997380.webp"}},
 {"id":997381,"date":1796611095,"from":1541031247,"media":{"type":"photo","w":945,"h":535,"size":67037,"file":"chats/-1001158333230/media/2026-12/997200/997381.jpg"},"reply":{"id":997372,"from":880075932,"text":"我nsa主要是香港用"}},
 {"id":997382,"date":1796611097,"from":1541031247,"text":"应该是这样的"},
@@ -427,5 +427,7 @@
 {"id":997519,"date":1796640828,"from":1472644035,"text":"都是color没差别"},
 {"id":997520,"date":1796640828,"from":1526182805,"text":"不然就是 Nothing Phone 2好了"},
 {"id":997521,"date":1796640833,"from":1526182805,"text":"草","reply":{"id":997519,"from":1472644035,"text":"都是color没差别"}},
-{"id":997522,"date":1796641037,"from":5207934356,"text":"No deleted account found from 3580 scanned users from this group 🚫👻","ents":[["code",30,4]]}
+{"id":997522,"date":1796641037,"from":5207934356,"text":"No deleted account found from 3580 scanned users from this group 🚫👻","ents":[["code",30,4]]},
+{"id":997523,"date":1796643828,"from":955821087,"text":"不对"},
+{"id":997524,"date":1796643837,"from":955821087,"text":"特斯拉车迷不是说"}
 ]
