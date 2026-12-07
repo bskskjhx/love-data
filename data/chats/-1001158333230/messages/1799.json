@@ -498,5 +498,5 @@
 {"id":997590,"date":1796658565,"from":1571950464,"text":"不是，现在这些损坏都是因为 qsee的kdf 逻辑，在锁定/解锁状态的context不一样"},
 {"id":997591,"date":1796658584,"from":648806410,"text":"oddo 那边说高通代码他们动不了","reply":{"id":997589,"from":648806410,"text":"soter 和 google key 都走这一套逻辑"}},
 {"id":997592,"date":1796658586,"from":648806410,"media":{"type":"sticker","size":247815,"mime":"video/webm","w":512,"h":512,"dur":1,"emoji":"0️⃣","file":"chats/-1001158333230/media/2026-12/997400/997592.webm"}},
-{"id":997593,"date":1796658622,"from":1526182805,"media":{"type":"sticker","size":43908,"mime":"image/webp","w":512,"h":512,"emoji":"🤔","file":"chats/-1001158333230/media/2026-12/997400/997593.webp"}}
+{"id":997593,"date":1796658622,"from":1526182805,"media":{"type":"sticker","size":43908,"mime":"image/webp","w":512,"h":512,"emoji":"🤔","file":"chats/-1001158333230/media/2026-12/997400/997593.webp"},"reacts":[["🥰",1]]}
 ]
