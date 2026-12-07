@@ -1,0 +1,6 @@
+[
+{"id":997594,"date":1796658646,"from":1526182805,"text":"不知道挑啥了"},
+{"id":997595,"date":1796658752,"from":1571950464,"text":"这些数据都是加密存储在rpmb里的，ta用qsee_kdf(NULL,label,...) 派生AES密钥进行加密解密\n在锁定状态下，第一个参数，也就是 context 传 NULL ，代表让TEE OS用硬件根密钥派生\n解锁状态下，context 传 NULL, TEE OS 会用 TA 相关的数据进行 sha256, 然后作为context 派生密钥\n这就导致了在锁定状态下加密存储的数据，无法在解锁状态解密","edit":1796658762},
+{"id":997596,"date":1796658965,"from":5799965478,"text":"我记得不止这一个因素……","reply":{"id":997595,"from":1571950464,"text":"这些数据都是加密存储在rpmb里的，ta用qsee_kdf(NULL,label,...) 派生AES密钥进行加密解密 在锁定状态下，第一个参数，也就是 context 传 NULL ，代表让TEE OS用硬件根密钥派生 解锁状态下，con"}},
+{"id":997597,"date":1796658980,"from":5799965478,"text":"km里是有的","reply":{"id":997588,"from":648806410,"text":"keymint 吗"}}
+]
