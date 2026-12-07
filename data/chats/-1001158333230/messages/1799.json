@@ -237,7 +237,7 @@
 {"id":997325,"date":1796581244,"from":648806410,"text":"用阿三根证书呢"},
 {"id":997326,"date":1796581248,"from":648806410,"media":{"type":"sticker","size":247815,"mime":"video/webm","w":512,"h":512,"dur":1,"emoji":"0️⃣","file":"chats/-1001158333230/media/2026-12/997200/997326.webm"}},
 {"id":997327,"date":1796581657,"from":1089608637,"text":"不知道有没有Fingerprint Pinning","reply":{"id":997325,"from":648806410,"text":"用阿三根证书呢"}},
-{"id":997328,"date":1796583168,"from":-1001231173515,"text":"SOTER 已成功修复（无模块）","media":{"type":"photo","w":1175,"h":2560,"size":215492,"file":"chats/-1001158333230/media/2026-12/997200/997328.jpg"},"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1796583164},"reacts":[["😁",19],["❤",1]],"views":1414},
+{"id":997328,"date":1796583168,"from":-1001231173515,"text":"SOTER 已成功修复（无模块）","media":{"type":"photo","w":1175,"h":2560,"size":215492,"file":"chats/-1001158333230/media/2026-12/997200/997328.jpg"},"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1796583164},"reacts":[["😁",19],["❤",1]],"views":1432},
 {"id":997329,"date":1796583420,"from":23545593,"svc":{"type":"join"}},
 {"id":997330,"date":1796583420,"from":609517172,"text":"Hey there Muhendis iletişim, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
 {"id":997331,"date":1796583551,"from":9244579484,"svc":{"type":"join"}},
@@ -348,5 +348,8 @@
 {"id":997440,"date":1796612756,"from":331875747,"text":"Passkey似乎难度不大，有些小论坛都支持"},
 {"id":997441,"date":1796612966,"from":7792122255,"text":"https://www.zhihu.com/question/652989477","ents":[["url",0,40]]},
 {"id":997442,"date":1796613139,"from":6814075513,"media":{"type":"sticker","size":83347,"mime":"video/webm","w":512,"h":512,"dur":0,"emoji":"👟","file":"chats/-1001158333230/media/2026-12/997400/997442.webm"}},
-{"id":997443,"date":1796614573,"from":1541031247,"text":"passkey能跳过风控系统吗"}
+{"id":997443,"date":1796614573,"from":1541031247,"text":"passkey能跳过风控系统吗"},
+{"id":997444,"date":1796614735,"from":9283649929,"text":"就是不想给别人用","reply":{"id":997430,"from":7792122255,"text":"神了，54版本就支持passkey了都81版本了还在灰度"}},
+{"id":997445,"date":1796614787,"from":6779538679,"text":"啊","reply":{"id":997328,"from":-1001231173515,"text":"[图片] SOTER 已成功修复（无模块）"}},
+{"id":997446,"date":1796614882,"from":7976947892,"media":{"type":"sticker","size":12918,"mime":"image/webp","w":512,"h":512,"emoji":"😁","file":"chats/-1001158333230/media/2026-12/997400/997446.webp"}}
 ]
