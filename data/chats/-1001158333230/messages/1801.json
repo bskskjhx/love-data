@@ -348,5 +348,10 @@
 {"id":998453,"date":1796845258,"from":9212884284,"svc":{"type":"join"}},
 {"id":998454,"date":1796845258,"from":609517172,"text":"Hey there 全网最低AI批发, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
 {"id":998455,"date":1796850873,"from":8909171263,"svc":{"type":"join"}},
-{"id":998456,"date":1796850873,"from":609517172,"text":"Hey there 全网最低AI批发, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"}
+{"id":998456,"date":1796850873,"from":609517172,"text":"Hey there 全网最低AI批发, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
+{"id":998457,"date":1796859880,"from":1794475072,"text":"tiann/iDroid\n可惜了，需要大约60GB来初始化。\n安装后打开，首次引导会检查设备、请你解除子进程限制并允许后台运行，然后从 Apple 服务器下载约 11 GB 固件并在手机上完成准备。需要 arm64、Armv8.3、8 GB 内存和 50 GB 可用空间。第一次启动需要几分钟，之后不到一分钟。","ents":[["a",0,12,"https://github.com/tiann/iDroid/releases/"],["quote",31,124,1]],"media":{"type":"webpage","url":"https://github.com/tiann/iDroid/releases","site":"GitHub","title":"Releases · tiann/iDroid","desc":"Contribute to tiann/iDroid development by creating an account on GitHub."},"edit":1796859903},
+{"id":998458,"date":1796859908,"from":880075932,"media":{"type":"photo","w":394,"h":1280,"size":86237,"file":"chats/-1001158333230/media/2026-12/998400/998458.jpg"}},
+{"id":998459,"date":1796859922,"from":880075932,"text":"跟交通状况关系不大","reply":{"id":998452,"from":5506662351,"text":"国内这交通状况不会表现太好"}},
+{"id":998460,"date":1796859930,"from":880075932,"text":"感觉有点黑稿","reply":{"id":998458,"from":880075932,"text":"[图片]"}},
+{"id":998461,"date":1796859953,"from":880075932,"text":"昨天还看到一个内部道路撞栅栏门的","reply":{"id":998459,"from":880075932,"text":"跟交通状况关系不大"}}
 ]
