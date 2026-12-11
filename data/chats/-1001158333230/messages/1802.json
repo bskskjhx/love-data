@@ -473,7 +473,10 @@
 {"id":999082,"date":1796995374,"from":5456107983,"text":"但是签出来只能过basic","reply":{"id":998824,"from":1541031247,"text":"胜在稳定"}},
 {"id":999083,"date":1796995765,"from":1405951570,"text":"坏了坏了，这下好了","media":{"type":"photo","w":348,"h":1280,"size":113825,"file":"chats/-1001158333230/media/2026-12/999000/999083.jpg"}},
 {"id":999084,"date":1796995814,"from":5456107983,"text":"再问远洋捕捞","reply":{"id":999083,"from":1405951570,"text":"[图片] 坏了坏了，这下好了"}},
-{"id":999085,"date":1796997628,"from":7792122255,"text":"#123云盘 Virustotal 扫描全绿，没发现异常。所以上一条删了。","ents":[["hashtag",0,6]],"media":{"type":"photo","w":1280,"h":743,"size":64701,"file":"chats/-1001158333230/media/2026-12/999000/999085.jpg"},"fwd":{"name":"蓝点网订阅频道","date":1796993955},"views":2505},
+{"id":999085,"date":1796997628,"from":7792122255,"text":"#123云盘 Virustotal 扫描全绿，没发现异常。所以上一条删了。","ents":[["hashtag",0,6]],"media":{"type":"photo","w":1280,"h":743,"size":64701,"file":"chats/-1001158333230/media/2026-12/999000/999085.jpg"},"fwd":{"name":"蓝点网订阅频道","date":1796993955},"views":2515},
 {"id":999086,"date":1796998015,"from":6408277731,"svc":{"type":"join"}},
-{"id":999087,"date":1796998015,"from":609517172,"text":"Hey there ye, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"}
+{"id":999087,"date":1796998015,"from":609517172,"text":"Hey there ye, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
+{"id":999088,"date":1797013552,"from":9296138144,"svc":{"type":"join"}},
+{"id":999089,"date":1797013552,"from":609517172,"text":"Hey there Ariadne, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
+{"id":999090,"date":1797013596,"from":9296138144,"text":"【日十万量长期寻一手 API 稳定上游源头直供】支持公户更好（可以对公+开发票优先）\n诚寻 Claude（官转 / Max / Bedrock / Vertex）、OpenAI / Codex、Gemini、Kiro 一手源头通道或自有号池\n要求：不降智、高并发稳定、支持先测后放量、价格有优势，长期合作结款痛快（拒二道贩子加价转手）\n有稳定一手货源的老板请直接私聊主号 @nazale123，带上模型与报价，合适直接开测起量","ents":[["mention",186,10]]}
 ]
