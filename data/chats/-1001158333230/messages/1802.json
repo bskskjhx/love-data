@@ -266,7 +266,7 @@
 {"id":998872,"date":1796926159,"from":648806410,"text":"怎么还有设备丢失状态"},
 {"id":998873,"date":1796926281,"from":5558125873,"text":"修改了 vbmeta 校验位就不行，对吧","edit":1796929461,"reply":{"id":998832,"from":5799965478,"text":"改过vbmeta的话就会死"}},
 {"id":998874,"date":1796926292,"from":5558125873,"text":"比如这个命令 fastboot --disable-verity --disable-verification"},
-{"id":998875,"date":1796926380,"from":-1001231173515,"text":"https://source.android.com/docs/security/features/keystore/attestation?hl=en#provisioninginfo_extension_schema\n\nAOSP 文档已更新该扩展字段的结构描述，8 固定为 vb_state","ents":[["url",0,110]],"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1796926377},"reacts":[["🌚",5]],"views":1523},
+{"id":998875,"date":1796926380,"from":-1001231173515,"text":"https://source.android.com/docs/security/features/keystore/attestation?hl=en#provisioninginfo_extension_schema\n\nAOSP 文档已更新该扩展字段的结构描述，8 固定为 vb_state","ents":[["url",0,110]],"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1796926377},"reacts":[["🌚",5]],"views":1540},
 {"id":998876,"date":1796926399,"from":1626413657,"svc":{"type":"join"}},
 {"id":998877,"date":1796926399,"from":609517172,"text":"Hey there 落栀 国内各大平台FU面YU情处理｜企业宫关｜个人声誉维护｜媒体宣传, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
 {"id":998878,"date":1796926423,"from":5385380076,"svc":{"type":"join"}},
@@ -424,5 +424,9 @@
 {"id":999030,"date":1796966560,"from":955821087,"text":"其实也不是超前消费啦"},
 {"id":999031,"date":1796966566,"from":955821087,"text":"就单纯好记账"},
 {"id":999032,"date":1796966631,"from":5287285590,"text":"我是建议你，狗招的卡，能掐了就掐，太垃圾，福利实在少，我搞这个兴业的也是图平常奶茶或者50块钱左右的饭打5折"},
-{"id":999033,"date":1796966683,"from":5287285590,"text":"原来我的💰还放狗招里，现在反正没之前多了，维持一个M1算给他面子了"}
+{"id":999033,"date":1796966683,"from":5287285590,"text":"原来我的💰还放狗招里，现在反正没之前多了，维持一个M1算给他面子了"},
+{"id":999034,"date":1796966736,"from":5287285590,"text":"我觉得你预算卡太紧了，形势所迫","reply":{"id":999026,"from":955821087,"text":"主要是多了5K我就没啥遗憾的了"}},
+{"id":999035,"date":1796967069,"from":5287285590,"text":"可悲的狗招真的一毛不拔一点油水都不给哈哈哈哈哈","media":{"type":"photo","w":589,"h":1280,"size":41167,"file":"chats/-1001158333230/media/2026-12/999000/999035.jpg"}},
+{"id":999036,"date":1796967202,"from":8181915359,"svc":{"type":"join"}},
+{"id":999037,"date":1796967203,"from":609517172,"text":"Hey there Cater, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"}
 ]
