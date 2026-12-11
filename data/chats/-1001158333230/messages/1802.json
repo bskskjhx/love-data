@@ -266,7 +266,7 @@
 {"id":998872,"date":1796926159,"from":648806410,"text":"怎么还有设备丢失状态"},
 {"id":998873,"date":1796926281,"from":5558125873,"text":"修改了 vbmeta 校验位就不行，对吧","edit":1796929461,"reply":{"id":998832,"from":5799965478,"text":"改过vbmeta的话就会死"}},
 {"id":998874,"date":1796926292,"from":5558125873,"text":"比如这个命令 fastboot --disable-verity --disable-verification"},
-{"id":998875,"date":1796926380,"from":-1001231173515,"text":"https://source.android.com/docs/security/features/keystore/attestation?hl=en#provisioninginfo_extension_schema\n\nAOSP 文档已更新该扩展字段的结构描述，8 固定为 vb_state","ents":[["url",0,110]],"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1796926377},"reacts":[["🌚",6]],"views":1819},
+{"id":998875,"date":1796926380,"from":-1001231173515,"text":"https://source.android.com/docs/security/features/keystore/attestation?hl=en#provisioninginfo_extension_schema\n\nAOSP 文档已更新该扩展字段的结构描述，8 固定为 vb_state","ents":[["url",0,110]],"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1796926377},"reacts":[["🌚",6]],"views":1828},
 {"id":998876,"date":1796926399,"from":1626413657,"svc":{"type":"join"}},
 {"id":998877,"date":1796926399,"from":609517172,"text":"Hey there 落栀 国内各大平台FU面YU情处理｜企业宫关｜个人声誉维护｜媒体宣传, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
 {"id":998878,"date":1796926423,"from":5385380076,"svc":{"type":"join"}},
@@ -453,5 +453,5 @@
 {"id":999059,"date":1796974265,"from":868035986,"text":"刚才收到了贴吧通知，把一个2013年的一个政治不正确的回帖给删了。。一路追查到十几年前","reacts":[["🥴",2]]},
 {"id":999062,"date":1796974557,"from":868035986,"text":"当时和我争论的那个人已经不见了"},
 {"id":999063,"date":1796974627,"from":868035986,"text":"基本上当年那些乐观主义者，毕业后都当了牛马。。","reacts":[["👍",3]]},
-{"id":999065,"date":1796976583,"from":8624028502,"text":"中国人能豪","media":{"type":"photo","w":692,"h":1280,"size":49941,"file":"chats/-1001158333230/media/2026-12/999000/999065.jpg"},"fwd":{"name":"舞缇娜 柊","date":1796976566},"reacts":[["😁",1]]}
+{"id":999065,"date":1796976583,"from":8624028502,"text":"中国人能豪","media":{"type":"photo","w":692,"h":1280,"size":49941,"file":"chats/-1001158333230/media/2026-12/999000/999065.jpg"},"fwd":{"name":"舞缇娜 柊","date":1796976566},"reacts":[["😁",2]]}
 ]
