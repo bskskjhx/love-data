@@ -266,7 +266,7 @@
 {"id":998872,"date":1796926159,"from":648806410,"text":"怎么还有设备丢失状态"},
 {"id":998873,"date":1796926281,"from":5558125873,"text":"修改了 vbmeta 校验位就不行，对吧","edit":1796929461,"reply":{"id":998832,"from":5799965478,"text":"改过vbmeta的话就会死"}},
 {"id":998874,"date":1796926292,"from":5558125873,"text":"比如这个命令 fastboot --disable-verity --disable-verification"},
-{"id":998875,"date":1796926380,"from":-1001231173515,"text":"https://source.android.com/docs/security/features/keystore/attestation?hl=en#provisioninginfo_extension_schema\n\nAOSP 文档已更新该扩展字段的结构描述，8 固定为 vb_state","ents":[["url",0,110]],"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1796926377},"reacts":[["🌚",5]],"views":1601},
+{"id":998875,"date":1796926380,"from":-1001231173515,"text":"https://source.android.com/docs/security/features/keystore/attestation?hl=en#provisioninginfo_extension_schema\n\nAOSP 文档已更新该扩展字段的结构描述，8 固定为 vb_state","ents":[["url",0,110]],"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1796926377},"reacts":[["🌚",5]],"views":1622},
 {"id":998876,"date":1796926399,"from":1626413657,"svc":{"type":"join"}},
 {"id":998877,"date":1796926399,"from":609517172,"text":"Hey there 落栀 国内各大平台FU面YU情处理｜企业宫关｜个人声誉维护｜媒体宣传, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
 {"id":998878,"date":1796926423,"from":5385380076,"svc":{"type":"join"}},
@@ -433,5 +433,18 @@
 {"id":999039,"date":1796967752,"from":5287285590,"text":"其他的好歹还有点油水，这种基本走的信用卡积分抵扣减免，还不算信用卡内返的刷卡金，狗招是真的一毛不拔那种，少得可怜","reply":{"id":999038,"from":1048457726,"text":"这也太少了"}},
 {"id":999040,"date":1796967791,"from":1048457726,"media":{"type":"photo","w":1318,"h":418,"size":37703,"file":"chats/-1001158333230/media/2026-12/999000/999040.jpg"}},
 {"id":999041,"date":1796967799,"from":5287285590,"text":"我有机会要跑HK去搞个汇丰pulse，动不动就返10%"},
-{"id":999042,"date":1796969111,"from":1048457726,"text":"你先看看返你的是什么","reply":{"id":999041,"from":5287285590,"text":"我有机会要跑HK去搞个汇丰pulse，动不动就返10%"}}
+{"id":999042,"date":1796969111,"from":1048457726,"text":"你先看看返你的是什么","reply":{"id":999041,"from":5287285590,"text":"我有机会要跑HK去搞个汇丰pulse，动不动就返10%"}},
+{"id":999043,"date":1796969121,"from":1048457726,"text":"rc只能还港币帐户"},
+{"id":999044,"date":1796969526,"from":955821087,"text":"据说现在14寸模具散热都挺🥵的","reply":{"id":999042,"from":1048457726,"text":"你先看看返你的是什么"}},
+{"id":999045,"date":1796969566,"from":1048457726,"text":"proled的14寸性能释放好了不少","reply":{"id":999044,"from":955821087,"text":"据说现在14寸模具散热都挺🥵的"}},
+{"id":999046,"date":1796969597,"from":955821087,"text":"PROLED款澳门那边最近贬值 标配款18000 RMB","reply":{"id":999045,"from":1048457726,"text":"proled的14寸性能释放好了不少"}},
+{"id":999047,"date":1796969609,"from":955821087,"text":"选配48G就要22000"},
+{"id":999048,"date":1796969614,"from":955821087,"text":"但是20000已经是极限了"},
+{"id":999049,"date":1796969615,"from":1048457726,"text":"澳门没有线上购买好像"},
+{"id":999050,"date":1796969618,"from":1048457726,"text":"只能线下"},
+{"id":999051,"date":1796969629,"from":955821087,"text":"这个更好办","reply":{"id":999049,"from":1048457726,"text":"澳门没有线上购买好像"}},
+{"id":999052,"date":1796969632,"from":955821087,"text":"就是澳门的直营店","edit":1796969639},
+{"id":999053,"date":1796969643,"from":955821087,"text":"他只看学生证"},
+{"id":999054,"date":1796969651,"from":955821087,"text":"不算购买的次数"},
+{"id":999055,"date":1796969659,"from":955821087,"text":"因为没有online store的好处（"}
 ]
