@@ -88,5 +88,10 @@
 {"id":999198,"date":1797078115,"from":609517172,"text":"Reported Hassan Troy [9290708185] to admins.​​​​​","ents":[["mname",9,11,9290708185],["code",22,10],["mname",44,1,6114970732],["mname",45,1,1571950464],["mname",46,1,648806410],["mname",47,1,5738024493],["mname",48,1,701955158]],"reply":{"id":999195,"from":9290708185,"text":"【日十万量长期寻一手 API 稳定上游源头直供】支持公户更好（可以对公+开发票优先） 诚寻 Claude（官转 / Max / Bedrock / Vertex）、OpenAI / Codex、Gemini、Kiro 一手源头通道或自有号池"}},
 {"id":999199,"date":1797078316,"from":7475026396,"media":{"type":"photo","w":1280,"h":831,"size":90458,"file":"chats/-1001158333230/media/2026-12/999000/999199.jpg"},"group":"14376626528926109"},
 {"id":999200,"date":1797078316,"from":7475026396,"media":{"type":"photo","w":960,"h":1280,"size":133566,"file":"chats/-1001158333230/media/2026-12/999200/999200.jpg"},"group":"14376626528926109"},
-{"id":999201,"date":1797078355,"from":8229884985,"text":"羡慕","reacts":[["👍",1]]}
+{"id":999201,"date":1797078355,"from":8229884985,"text":"羡慕","reacts":[["👍",1]]},
+{"id":999202,"date":1797083624,"from":266806493,"text":"消息称三星 Galaxy S27 Ultra 开启防窥后，亮度比上代提高 40%\nhttps://www.ithome.com/1/041/042.htm","ents":[["url",41,36]],"media":{"type":"webpage","url":"https://ithome.com/1/041/042.htm","site":"Ithome","title":"消息称三星 Galaxy S27 Ultra 开启防窥后，亮度比上代提高 40%  - IT之家","desc":"据博主 @i冰宇宙 今日爆料，三星 Galaxy S27 Ultra 的防窥屏 2.0  将带来改善：开启防窥后，亮度比上代提高 40%。消息源 Lanzuk 此前爆料称三星 Galaxy S27 Ultra 有望搭载升级版“隐私屏幕 2.0”，而 Galaxy S27 Pro 或将仅配备小幅改进的“隐私屏幕 1.0+”。#三星GalaxyS27Ultra#"},"reacts":[["😁",2]]},
+{"id":999203,"date":1797083823,"from":40065588,"text":"还惦记着那防窥呢……","reply":{"id":999202,"from":266806493,"text":"消息称三星 Galaxy S27 Ultra 开启防窥后，亮度比上代提高 40% https://www.ithome.com/1/041/042.htm"}},
+{"id":999204,"date":1797083825,"from":40065588,"text":"麻了"},
+{"id":999205,"date":1797083951,"from":880075932,"media":{"type":"photo","w":1280,"h":1017,"size":100143,"file":"chats/-1001158333230/media/2026-12/999200/999205.jpg"}},
+{"id":999206,"date":1797083968,"from":880075932,"text":"又一奇观"}
 ]
