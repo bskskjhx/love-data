@@ -256,5 +256,7 @@
 {"id":999366,"date":1797131336,"from":7657940453,"svc":{"type":"join"}},
 {"id":999367,"date":1797131336,"from":609517172,"text":"Hey there lm, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
 {"id":999368,"date":1797131677,"from":5164215469,"text":"找的供应商，智力还在测试","reply":{"id":999362,"from":1541031247,"text":"📖 贴纸"}},
-{"id":999369,"date":1797131689,"from":1541031247,"media":{"type":"sticker","size":21180,"mime":"application/x-tgsticker","w":512,"h":512,"emoji":"🔎","animated":true,"file":"chats/-1001158333230/media/2026-12/999200/999369.tgs"},"reply":{"id":999368,"from":5164215469,"text":"找的供应商，智力还在测试"}}
+{"id":999369,"date":1797131689,"from":1541031247,"media":{"type":"sticker","size":21180,"mime":"application/x-tgsticker","w":512,"h":512,"emoji":"🔎","animated":true,"file":"chats/-1001158333230/media/2026-12/999200/999369.tgs"},"reply":{"id":999368,"from":5164215469,"text":"找的供应商，智力还在测试"}},
+{"id":999370,"date":1797132185,"from":5506662351,"text":"/prpr@kotomei_bot","ents":[["cmd",0,17]],"reply":{"id":999344,"from":648806410,"text":"在"}},
+{"id":999371,"date":1797132187,"from":400911764,"text":"( >  < )","reply":{"id":999370,"from":5506662351,"text":"/prpr@kotomei_bot"}}
 ]
