@@ -324,5 +324,7 @@
 {"id":999438,"date":1797183462,"from":609517172,"text":"Reported 鸡你太美 [5412432270] to admins.​​​​​","ents":[["mname",9,4,5412432270],["code",15,10],["mname",37,1,6114970732],["mname",38,1,1571950464],["mname",39,1,648806410],["mname",40,1,5738024493],["mname",41,1,701955158]],"reply":{"id":999433}},
 {"id":999439,"date":1797183468,"from":331875747,"text":"管理睡着了吗？"},
 {"id":999440,"date":1797184967,"from":594317380,"text":"确实都睡了吧"},
-{"id":999441,"date":1797186971,"from":5207934356,"text":"No deleted account found from 3583 scanned users from this group 🚫👻","ents":[["code",30,4]]}
+{"id":999441,"date":1797186971,"from":5207934356,"text":"No deleted account found from 3583 scanned users from this group 🚫👻","ents":[["code",30,4]]},
+{"id":999442,"date":1797190143,"from":331875747,"text":"终于又可以在WSA上运行FGO了","reply":{"id":999348,"from":331875747,"text":"有这么好的项目怎么不早说"}},
+{"id":999443,"date":1797190159,"from":331875747,"text":"不过不太稳定，性能表现也不如原版"}
 ]
