@@ -231,5 +231,7 @@
 {"id":999341,"date":1797126555,"from":5799965478,"text":"@MlgmXyysd 你那个wsa还有在搞吗","ents":[["mention",0,10]],"edit":1797126562},
 {"id":999342,"date":1797126579,"from":5799965478,"text":"https://github.com/wesmar/wsa-next","ents":[["url",0,34]],"media":{"type":"webpage","url":"https://github.com/wesmar/wsa-next","site":"GitHub","title":"GitHub - wesmar/wsa-next: WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, Windows Hello fingerprint, SIM/SMS/MMS, root via Windows Hello or optional Magisk, Vulkan 1.2, keymapper, ARM64 ndk_translation. Free, MIT, Certum-signed.","desc":"WSA-Next: Android 15 for WSA on Windows 11, Windows 10 and ARM64, built from AOSP with Google Play and Linux 6.18. C++23 installer, Bluetooth, Windows Hello fingerprint, SIM/SMS/MMS, root via Windo..."}},
 {"id":999343,"date":1797126592,"from":5799965478,"text":"看到有人给他上了6.18 不知道是不是ack"},
-{"id":999344,"date":1797126875,"from":648806410,"text":"在","reply":{"id":999341,"from":5799965478,"text":"@MlgmXyysd 你那个wsa还有在搞吗"}}
+{"id":999344,"date":1797126875,"from":648806410,"text":"在","reply":{"id":999341,"from":5799965478,"text":"@MlgmXyysd 你那个wsa还有在搞吗"}},
+{"id":999345,"date":1797128903,"from":8532340012,"svc":{"type":"join"}},
+{"id":999346,"date":1797128904,"from":609517172,"text":"Hey there Mqyerli, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"}
 ]
