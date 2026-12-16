@@ -127,7 +127,7 @@
 {"id":999750,"date":1797346386,"from":5799965478,"text":"现在最好玩的甚至是pixel了"},
 {"id":999751,"date":1797346415,"from":5799965478,"text":"你随随便便照着asb所说的 在trusty源码里能找到几十个EoP"},
 {"id":999752,"date":1797346417,"from":5799965478,"media":{"type":"sticker","size":17562,"mime":"image/webp","w":512,"h":512,"emoji":"🥲","file":"chats/-1001158333230/media/2026-12/999600/999752.webp"}},
-{"id":999753,"date":1797346693,"from":-1001231173515,"text":"MediaTek 路由器身份认证漏洞：新时代的 WiFi 万能钥匙\n\nhttps://subjective.work/blog/saenguine/en.html","ents":[["url",35,46]],"edit":1797346707,"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1797346690},"reacts":[["🤯",61],["😁",9],["❤",1]],"views":2601},
+{"id":999753,"date":1797346693,"from":-1001231173515,"text":"MediaTek 路由器身份认证漏洞：新时代的 WiFi 万能钥匙\n\nhttps://subjective.work/blog/saenguine/en.html","ents":[["url",35,46]],"edit":1797346707,"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1797346690},"reacts":[["🤯",61],["😁",9],["❤",1]],"views":2610},
 {"id":999754,"date":1797346790,"from":5694534255,"text":"等工具","reacts":[["🤡",1]],"reply":{"id":999753,"from":-1001231173515,"text":"MediaTek 路由器身份认证漏洞：新时代的 WiFi 万能钥匙  https://subjective.work/blog/saenguine/en.html"}},
 {"id":999755,"date":1797346799,"from":6382729446,"text":"看不懂","reply":{"id":999753,"from":-1001231173515,"text":"MediaTek 路由器身份认证漏洞：新时代的 WiFi 万能钥匙  https://subjective.work/blog/saenguine/en.html"}},
 {"id":999756,"date":1797346851,"from":1794475072,"text":"简而言之，就是可以随意连接未修补漏洞的WPA-2/WPA-3 WiFi","reply":{"id":999755,"from":6382729446,"text":"看不懂"}},
@@ -317,5 +317,8 @@
 {"id":999940,"date":1797429643,"from":417084076,"svc":{"type":"join"}},
 {"id":999941,"date":1797429644,"from":609517172,"text":"Hey there W, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
 {"id":999942,"date":1797430749,"from":9071524475,"svc":{"type":"join"}},
-{"id":999943,"date":1797430749,"from":609517172,"text":"Hey there Jo, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"}
+{"id":999943,"date":1797430749,"from":609517172,"text":"Hey there Jo, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
+{"id":999944,"date":1797435305,"from":880075932,"text":"平等信号","reply":{"id":999869,"from":955821087,"text":"世界级铁路服务的MTR 网怎么能这么卡啊"}},
+{"id":999945,"date":1797435320,"from":880075932,"text":"那几个隧道我都不知道信号覆盖有这么难吗"},
+{"id":999946,"date":1797435327,"from":880075932,"text":"必断网"}
 ]
