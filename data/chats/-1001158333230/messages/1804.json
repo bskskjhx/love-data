@@ -127,7 +127,7 @@
 {"id":999750,"date":1797346386,"from":5799965478,"text":"现在最好玩的甚至是pixel了"},
 {"id":999751,"date":1797346415,"from":5799965478,"text":"你随随便便照着asb所说的 在trusty源码里能找到几十个EoP"},
 {"id":999752,"date":1797346417,"from":5799965478,"media":{"type":"sticker","size":17562,"mime":"image/webp","w":512,"h":512,"emoji":"🥲","file":"chats/-1001158333230/media/2026-12/999600/999752.webp"}},
-{"id":999753,"date":1797346693,"from":-1001231173515,"text":"MediaTek 路由器身份认证漏洞：新时代的 WiFi 万能钥匙\n\nhttps://subjective.work/blog/saenguine/en.html","ents":[["url",35,46]],"edit":1797346707,"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1797346690},"reacts":[["🤯",60],["😁",8],["❤",1]],"views":2510},
+{"id":999753,"date":1797346693,"from":-1001231173515,"text":"MediaTek 路由器身份认证漏洞：新时代的 WiFi 万能钥匙\n\nhttps://subjective.work/blog/saenguine/en.html","ents":[["url",35,46]],"edit":1797346707,"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1797346690},"reacts":[["🤯",60],["😁",8],["❤",1]],"views":2518},
 {"id":999754,"date":1797346790,"from":5694534255,"text":"等工具","reacts":[["🤡",1]],"reply":{"id":999753,"from":-1001231173515,"text":"MediaTek 路由器身份认证漏洞：新时代的 WiFi 万能钥匙  https://subjective.work/blog/saenguine/en.html"}},
 {"id":999755,"date":1797346799,"from":6382729446,"text":"看不懂","reply":{"id":999753,"from":-1001231173515,"text":"MediaTek 路由器身份认证漏洞：新时代的 WiFi 万能钥匙  https://subjective.work/blog/saenguine/en.html"}},
 {"id":999756,"date":1797346851,"from":1794475072,"text":"简而言之，就是可以随意连接未修补漏洞的WPA-2/WPA-3 WiFi","reply":{"id":999755,"from":6382729446,"text":"看不懂"}},
@@ -312,5 +312,6 @@
 {"id":999935,"date":1797424128,"from":5164215469,"text":"先拿下临时root","media":{"type":"photo","w":1929,"h":2174,"size":183010,"file":"chats/-1001158333230/media/2026-12/999800/999935.jpg"}},
 {"id":999936,"date":1797424129,"from":5164215469,"media":{"type":"sticker","size":46178,"mime":"image/webp","w":512,"h":512,"emoji":"👄","file":"chats/-1001158333230/media/2026-12/999800/999936.webp"}},
 {"id":999937,"date":1797425817,"from":5164215469,"text":"分析结果是高度可行，值得尝试，只可惜沟槽的地方9点断电，来不及了，只能明天再试","reply":{"id":999934,"from":648806410,"text":"0️⃣ 贴纸"}},
-{"id":999938,"date":1797426147,"from":1541031247,"text":"6","reply":{"id":999884,"from":5164215469,"text":"酷安有现成方案但是全都加了加群校验，美名其曰防倒卖，我倒感觉是又当又立的，很烦人，然后群又关闭申请"}}
+{"id":999938,"date":1797426147,"from":1541031247,"text":"6","reply":{"id":999884,"from":5164215469,"text":"酷安有现成方案但是全都加了加群校验，美名其曰防倒卖，我倒感觉是又当又立的，很烦人，然后群又关闭申请"}},
+{"id":999939,"date":1797427767,"from":891951610,"text":"史一坨","reply":{"id":999869,"from":955821087,"text":"世界级铁路服务的MTR 网怎么能这么卡啊"}}
 ]
