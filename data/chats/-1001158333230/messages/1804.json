@@ -393,5 +393,6 @@
 {"id":1000020,"date":1797465765,"from":648806410,"media":{"type":"sticker","size":231108,"mime":"video/webm","w":512,"h":512,"dur":2,"emoji":"0️⃣","file":"chats/-1001158333230/media/2026-12/1000000/1000020.webm"}},
 {"id":1000021,"date":1797465779,"from":5164215469,"text":"售后明天开门，只能去跑一趟了"},
 {"id":1000022,"date":1797466371,"from":5164215469,"text":"这路线你之前试过吗，有没有成功的先例","reply":{"id":1000016,"from":648806410,"text":"您咋签的"}},
-{"id":1000023,"date":1797466434,"from":5164215469,"media":{"type":"sticker","size":35812,"mime":"image/webp","w":512,"h":512,"emoji":"🐦","file":"chats/-1001158333230/media/2026-12/1000000/1000023.webp"}}
+{"id":1000023,"date":1797466434,"from":5164215469,"media":{"type":"sticker","size":35812,"mime":"image/webp","w":512,"h":512,"emoji":"🐦","file":"chats/-1001158333230/media/2026-12/1000000/1000023.webp"}},
+{"id":1000024,"date":1797467464,"from":5164215469,"text":"我看了下，大肥鱼把Chain Descriptor改成了hash Descriptor"}
 ]
