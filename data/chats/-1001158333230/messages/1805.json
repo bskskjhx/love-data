@@ -12,7 +12,7 @@
 {"id":1000140,"date":1797560879,"from":707953138,"text":"以后怕不是ios版应用也得检测环境了","reacts":[["😁",3]]},
 {"id":1000141,"date":1797564207,"from":146646546,"svc":{"type":"join"}},
 {"id":1000142,"date":1797564208,"from":609517172,"text":"Hey there Piti, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
-{"id":1000143,"date":1797565410,"from":-1001231173515,"media":{"type":"photo","w":1272,"h":382,"size":63761,"file":"chats/-1001158333230/media/2026-12/1000000/1000143.jpg"},"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1797565407},"reacts":[["💩",18]],"views":589},
+{"id":1000143,"date":1797565410,"from":-1001231173515,"media":{"type":"photo","w":1272,"h":382,"size":63761,"file":"chats/-1001158333230/media/2026-12/1000000/1000143.jpg"},"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1797565407},"reacts":[["💩",19]],"views":624},
 {"id":1000144,"date":1797565596,"from":8959361849,"svc":{"type":"join"}},
 {"id":1000145,"date":1797565597,"from":609517172,"text":"Hey there 摸鱼真香, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
 {"id":1000146,"date":1797565599,"from":8861702046,"svc":{"type":"join"}},
@@ -34,5 +34,8 @@
 {"id":1000162,"date":1797567975,"from":5164215469,"text":"风神战甲又是什么雷霆玩意，手机壳吗","reply":{"id":1000143,"from":-1001231173515,"text":"[图片]"}},
 {"id":1000163,"date":1797568925,"from":1472644035,"text":"带风扇、风道的手机壳"},
 {"id":1000164,"date":1797569011,"from":8959361849,"svc":{"type":"join"}},
-{"id":1000165,"date":1797569011,"from":609517172,"text":"Hey there 摸鱼真香, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"}
+{"id":1000165,"date":1797569011,"from":609517172,"text":"Hey there 摸鱼真香, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
+{"id":1000166,"date":1797569199,"from":8861702046,"svc":{"type":"join"}},
+{"id":1000167,"date":1797569199,"from":609517172,"text":"Hey there 阿杰想躺平, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
+{"id":1000168,"date":1797569304,"from":331875747,"text":"一直都会，有些软件会检测越狱状态","reply":{"id":1000140,"from":707953138,"text":"以后怕不是ios版应用也得检测环境了"}}
 ]
