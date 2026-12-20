@@ -435,5 +435,9 @@
 {"id":1000568,"date":1797777432,"from":868035986,"text":"插座如果有老化比较松，本身就会增加虚连风险，测试是一方面，但安全性设计尽量避免这种大头插。。"},
 {"id":1000569,"date":1797777603,"from":7792122255,"text":"https://x.com/Ivon852/status/2134369589723357429","ents":[["url",0,48]],"media":{"type":"webpage","url":"https://fixupx.com/Ivon852/status/2134369589723357429?s=19","site":"FixupX","title":"Ivon852 (@Ivon852)","desc":"能任意解鎖BL + 刷機 + root的Android手機越來越少了，國際主流廠商只剩下Sony、Pixel、Nothing不會在你解鎖刷機的時候百般刁難。Big tech還爲了安全性理由還要用Play Integrity來限制人們的自由。\n\n爲此，歐洲多個開源組織KDE、/e/OS、Murena、RepairCafe發起聯署活動「Own Your Phone」，要求歐盟立法規範，智慧型手機應該要可以自由解鎖Bootloader，得以安裝第三方系統，防止手機軟體支援年限到期後就被強制淘汰。同時這也能賦予消費者更大的自行維修權利(Right to repair)。\n\n另外他們還要求讓Play Integrity能在其他系統使用，不被Google一家公司掌控，這恰好符合GrapheneOS之前倡議的目標。GrapheneOS開發者一直以來都指控，Google用自家的Play Integrity"}},
 {"id":1000570,"date":1797777777,"from":8117334859,"text":"笑掉大牙，有啥用"},
-{"id":1000571,"date":1797777968,"from":331875747,"text":"iDroidn","reply":{"id":1000556,"from":6532556043,"text":"[图片]"}}
+{"id":1000571,"date":1797777968,"from":331875747,"text":"iDroidn","reply":{"id":1000556,"from":6532556043,"text":"[图片]"}},
+{"id":1000572,"date":1797778121,"from":868035986,"text":"有没有用，但至少也是一个集体性的态度的表达"},
+{"id":1000573,"date":1797778295,"from":868035986,"text":"而且，有些充电头220v上电会有比较多的火花","reply":{"id":1000568,"from":868035986,"text":"插座如果有老化比较松，本身就会增加虚连风险，测试是一方面，但安全性设计尽量避免这种大头插。。"}},
+{"id":1000574,"date":1797778330,"from":868035986,"text":"使用时注意别虚连就行，特别是边玩边充"},
+{"id":1000575,"date":1797778335,"from":1541031247,"text":"干烂三星","reply":{"id":1000569,"from":7792122255,"text":"https://x.com/Ivon852/status/2134369589723357429"}}
 ]
