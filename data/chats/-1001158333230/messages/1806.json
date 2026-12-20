@@ -7,5 +7,8 @@
 {"id":1000640,"date":1797781360,"from":648749719,"text":"被锁了，那就只能 9008 了，在加上没有授权进入方法","reply":{"id":1000639,"from":6608113823,"text":"所以我可能得当面短接9008刷机了，因为他们电脑上写的要进recovery"}},
 {"id":1000641,"date":1797781376,"from":648749719,"text":"那就默认 recovery 不存在"},
 {"id":1000642,"date":1797782971,"from":9196692150,"svc":{"type":"join"}},
-{"id":1000643,"date":1797782971,"from":609517172,"text":"Hey there Ash, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"}
+{"id":1000643,"date":1797782971,"from":609517172,"text":"Hey there Ash, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
+{"id":1000644,"date":1797792845,"from":648806410,"text":"你如果把recovery干废了，售后就进不去edl了","reply":{"id":1000618,"from":6608113823,"text":"请问oddo的手表如果刷砖头售后可以救吗"}},
+{"id":1000645,"date":1797792857,"from":648806410,"text":"你只能自己短接了"},
+{"id":1000646,"date":1797792870,"from":648806410,"text":"售后的recovery是edl模式，oddo只锁了普通模式"}
 ]
