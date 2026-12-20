@@ -367,5 +367,8 @@
 {"id":1000499,"date":1797753527,"from":5799965478,"text":"那是bug吧","reply":{"id":1000492,"from":5164215469,"text":"OS6也改了，OS4有个特性，GpuConfiguration可以携带任意多token进入cmdline OS7也限制了，只能写一位"}},
 {"id":1000500,"date":1797753538,"from":5164215469,"text":"是的，所以修了","reply":{"id":1000499,"from":5799965478,"text":"那是bug吧"}},
 {"id":1000501,"date":1797755065,"from":9115836655,"svc":{"type":"join"}},
-{"id":1000502,"date":1797755065,"from":609517172,"text":"Hey there user, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"}
+{"id":1000502,"date":1797755065,"from":609517172,"text":"Hey there user, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
+{"id":1000503,"date":1797755635,"from":7162243624,"text":"我建议每个路口2个公共厕所分男女","reply":{"id":1000498,"from":648749719,"text":"太经典了，建议正在开发的项目旁边开一个健身房"}},
+{"id":1000504,"date":1797755645,"from":7162243624,"text":"真的很需要"},
+{"id":1000505,"date":1797755672,"from":7162243624,"text":"🐩"}
 ]
