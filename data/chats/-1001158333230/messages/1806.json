@@ -55,5 +55,6 @@
 {"id":1000688,"date":1797821496,"from":6565455016,"media":{"type":"sticker","size":37168,"mime":"image/webp","w":512,"h":512,"emoji":"😵","file":"chats/-1001158333230/media/2026-12/1000600/1000688.webp"}},
 {"id":1000689,"date":1797821522,"from":955821087,"text":"我去哪里都远"},
 {"id":1000690,"date":1797821524,"from":955821087,"media":{"type":"sticker","size":7670,"mime":"image/webp","w":407,"h":512,"emoji":"🐲","file":"chats/-1001158333230/media/2026-12/1000600/1000690.webp"}},
-{"id":1000691,"date":1797823672,"from":891951610,"text":"sb三星","reply":{"id":1000655,"from":7292350442,"text":"@Aesthed1 Z TriFold 2"}}
+{"id":1000691,"date":1797823672,"from":891951610,"text":"sb三星","reply":{"id":1000655,"from":7292350442,"text":"@Aesthed1 Z TriFold 2"}},
+{"id":1000692,"date":1797834456,"from":6608113823,"text":"请问一下售后的那个刷机工具是可以擦除userdata的吗，还是说没得选强制保数据","edit":1797834511,"reply":{"id":1000646,"from":648806410,"text":"售后的recovery是edl模式，oddo只锁了普通模式"}}
 ]
