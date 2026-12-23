@@ -76,7 +76,7 @@
 {"id":1001226,"date":1797987582,"from":1663851031,"text":"但为什么note18都出来了","reply":{"id":1001209,"from":6532556043,"text":"今天是Note13系列锁死bl一周年"}},
 {"id":1001227,"date":1797987689,"from":1526182805,"text":"我的2024就解鎖了","reply":{"id":1001209,"from":6532556043,"text":"今天是Note13系列锁死bl一周年"}},
 {"id":1001228,"date":1797987697,"from":1526182805,"media":{"type":"sticker","size":14562,"mime":"image/webp","w":512,"h":272,"emoji":"🤪","file":"chats/-1001158333230/media/2026-12/1001200/1001228.webp"}},
-{"id":1001229,"date":1797988840,"from":-1001231173515,"text":"乐子 123，现在知道滑跪了？取回自己的文件还要等你闲时？","media":{"type":"photo","w":864,"h":1687,"size":215265,"file":"chats/-1001158333230/media/2026-12/1001200/1001229.jpg"},"edit":1797988912,"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1797988837},"reacts":[["🤡",73],["🤣",3]],"views":2371},
+{"id":1001229,"date":1797988840,"from":-1001231173515,"text":"乐子 123，现在知道滑跪了？取回自己的文件还要等你闲时？","media":{"type":"photo","w":864,"h":1687,"size":215265,"file":"chats/-1001158333230/media/2026-12/1001200/1001229.jpg"},"edit":1797988912,"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1797988837},"reacts":[["🤡",73],["🤣",3]],"views":2394},
 {"id":1001230,"date":1797988898,"from":1211361252,"text":"跪的不够诚恳","reacts":[["👍",1]],"reply":{"id":1001229,"from":-1001231173515,"text":"[图片] 乐子 123，现在知道滑跪了？取回自己的文件还要等你闲时？"}},
 {"id":1001231,"date":1797988905,"from":8181466377,"svc":{"type":"join"}},
 {"id":1001232,"date":1797988905,"from":609517172,"text":"Hey there 昔涟, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
@@ -245,5 +245,8 @@
 {"id":1001397,"date":1798021560,"from":1541031247,"text":"过程呢","reply":{"id":1001396,"from":868035986,"text":"[图片] 战报出来了"}},
 {"id":1001398,"date":1798021614,"from":868035986,"text":"话说我用的hd560s虽是森海，但声音风格并非森海。。而是哈曼风格。。"},
 {"id":1001399,"date":1798021626,"from":868035986,"text":"贴吧的，正围观呢","reply":{"id":1001397,"from":1541031247,"text":"过程呢"}},
-{"id":1001400,"date":1798021757,"from":868035986,"text":"哈曼耳机就是监听风格，与hd6系不同。。\nhd560s与550，590，490pro是差不多一个风格，与600，650，660不一样。。","reply":{"id":1001398,"from":868035986,"text":"话说我用的hd560s虽是森海，但声音风格并非森海。。而是哈曼风格。。"}}
+{"id":1001400,"date":1798021757,"from":868035986,"text":"哈曼耳机就是监听风格，与hd6系不同。。\nhd560s与550，590，490pro是差不多一个风格，与600，650，660不一样。。","reply":{"id":1001398,"from":868035986,"text":"话说我用的hd560s虽是森海，但声音风格并非森海。。而是哈曼风格。。"}},
+{"id":1001401,"date":1798022220,"from":868035986,"text":"560s与490pro不相上下，490pro失真比560s更低，但曲线没有560s更贴近哈曼。。然后560s在2023年+批次做了一次改进，减小了4k的峰，配合特定耳罩，曲线在560s与490pro之间。。"},
+{"id":1001402,"date":1798022237,"from":868035986,"text":"https://diyaudioheaven.wordpress.com/measurements/brands-s-se/hd-560s/","ents":[["url",0,70]],"media":{"type":"webpage","url":"https://diyaudioheaven.wordpress.com/measurements/brands-s-se/hd-560s","site":"DIY-Audio-Heaven","title":"HD560S","desc":"back to Sennheiserback to measurementshome published: Sep-24-2020, updated: Nov-24-2024 NO SMOOTHING is applied to the shown plots. Most measurement sites have some smoothing applied which ‘irons f…"}},
+{"id":1001403,"date":1798022274,"from":868035986,"text":"具体可以看560s两个批次测试结果与hd490pro的区别","reply":{"id":1001402,"from":868035986,"text":"https://diyaudioheaven.wordpress.com/measurements/brands-s-se/hd-560s/"}}
 ]
