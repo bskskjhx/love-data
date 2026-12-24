@@ -34,7 +34,7 @@
 {"id":1001691,"date":1798115905,"from":955821087,"text":"只不过M5 Pro跑RDR2高画质1440p"},
 {"id":1001692,"date":1798115908,"from":955821087,"text":"可以满60","edit":1798115914},
 {"id":1001693,"date":1798115918,"from":955821087,"text":"没怎么掉过"},
-{"id":1001694,"date":1798116724,"from":-1001231173515,"text":"https://github.com/MlgmXyysd/openadb_MU5250/blob/master/openadb.php\n\n更新了一下 ZTE U60 Pro 的 ADB 脚本：\n- 优化请求格式\n- 修复部分版本固件获取 sault 失败的问题（启用 cookie）\n- 新增 B28 及更新版本（最新 B31 测试支持）开机自启 ADB 的路径\n- 为旧版临时启用 ADB 路径添加开机自启 ADB 的方法提示","ents":[["url",0,67]],"media":{"type":"webpage","url":"https://github.com/MlgmXyysd/openadb_MU5250/blob/master/openadb.php","site":"GitHub","title":"openadb_MU5250/openadb.php at master · MlgmXyysd/openadb_MU5250","desc":"ZTE 5G Mobile Wi-Fi U60 Pro MU5250 Debug Port Enabler - MlgmXyysd/openadb_MU5250"},"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1798116720},"reacts":[["❤",4]],"views":1488},
+{"id":1001694,"date":1798116724,"from":-1001231173515,"text":"https://github.com/MlgmXyysd/openadb_MU5250/blob/master/openadb.php\n\n更新了一下 ZTE U60 Pro 的 ADB 脚本：\n- 优化请求格式\n- 修复部分版本固件获取 sault 失败的问题（启用 cookie）\n- 新增 B28 及更新版本（最新 B31 测试支持）开机自启 ADB 的路径\n- 为旧版临时启用 ADB 路径添加开机自启 ADB 的方法提示","ents":[["url",0,67]],"media":{"type":"webpage","url":"https://github.com/MlgmXyysd/openadb_MU5250/blob/master/openadb.php","site":"GitHub","title":"openadb_MU5250/openadb.php at master · MlgmXyysd/openadb_MU5250","desc":"ZTE 5G Mobile Wi-Fi U60 Pro MU5250 Debug Port Enabler - MlgmXyysd/openadb_MU5250"},"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1798116720},"reacts":[["❤",4]],"views":1492},
 {"id":1001695,"date":1798116840,"from":630770197,"text":"刚经历过，比买硬盘还贵😭","reply":{"id":1001241,"from":868035986,"text":"已经降了，但现在幅度不大。。话说备份个人数据，买个机械大盘也不算贵。。但凡经历过一次数据恢复的价格毒打…"}},
 {"id":1001696,"date":1798117394,"from":868035986,"text":"恢复数据4000起，开盘费就400","reply":{"id":1001695,"from":630770197,"text":"刚经历过，比买硬盘还贵😭"}},
 {"id":1001697,"date":1798117461,"from":8889274244,"text":"This looks like a proper lifesaver for those ZTE devices.","reply":{"id":1001694,"from":-1001231173515,"text":"https://github.com/MlgmXyysd/openadb_MU5250/blob/master/openadb.php  更新了一下 ZTE U60 Pro 的 ADB 脚本： - 优化请求格式 - 修复部分版本固件获取 s"}},
@@ -170,5 +170,7 @@
 {"id":1001827,"date":1798128999,"from":6036336209,"text":"压缩分卷","reply":{"id":1001825,"from":1541031247,"text":"有单文件上限"}},
 {"id":1001828,"date":1798129579,"from":8514602480,"svc":{"type":"join"}},
 {"id":1001829,"date":1798129580,"from":609517172,"text":"Hey there ANDRES, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
-{"id":1001830,"date":1798129626,"from":8514602480,"text":"【日十万量急寻一手源头号池】支持公户优先（可对公+开发票）\n长期直采以下 4 类稳定源头通道（拒 Kiro / 杂牌逆向 / 二道贩子）：\n1. Claude 官转（Anthropic 官转）\n2. OpenAI 官转\n3. AZ GPT（Azure OpenAI）\n4. VT Gemini（Google Vertex AI）\n要求：不降智、不掺水、高并发稳定、支持缓存、支持先测 Key 后快速放量，长期合作结款痛快\n有自有号池或一手直供的老板，请直接私聊主号 @nazale123，带渠道类型与报价，合适直接开测起量","ents":[["mention",233,10]],"reacts":[["💩",1]]}
+{"id":1001830,"date":1798129626,"from":8514602480,"text":"【日十万量急寻一手源头号池】支持公户优先（可对公+开发票）\n长期直采以下 4 类稳定源头通道（拒 Kiro / 杂牌逆向 / 二道贩子）：\n1. Claude 官转（Anthropic 官转）\n2. OpenAI 官转\n3. AZ GPT（Azure OpenAI）\n4. VT Gemini（Google Vertex AI）\n要求：不降智、不掺水、高并发稳定、支持缓存、支持先测 Key 后快速放量，长期合作结款痛快\n有自有号池或一手直供的老板，请直接私聊主号 @nazale123，带渠道类型与报价，合适直接开测起量","ents":[["mention",233,10]],"reacts":[["💩",1]]},
+{"id":1001831,"date":1798148269,"from":8822520016,"svc":{"type":"join"}},
+{"id":1001832,"date":1798148269,"from":609517172,"text":"Hey there 下班打卡, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"}
 ]
