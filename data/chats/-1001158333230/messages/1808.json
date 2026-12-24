@@ -34,7 +34,7 @@
 {"id":1001691,"date":1798115905,"from":955821087,"text":"只不过M5 Pro跑RDR2高画质1440p"},
 {"id":1001692,"date":1798115908,"from":955821087,"text":"可以满60","edit":1798115914},
 {"id":1001693,"date":1798115918,"from":955821087,"text":"没怎么掉过"},
-{"id":1001694,"date":1798116724,"from":-1001231173515,"text":"https://github.com/MlgmXyysd/openadb_MU5250/blob/master/openadb.php\n\n更新了一下 ZTE U60 Pro 的 ADB 脚本：\n- 优化请求格式\n- 修复部分版本固件获取 sault 失败的问题（启用 cookie）\n- 新增 B28 及更新版本（最新 B31 测试支持）开机自启 ADB 的路径\n- 为旧版临时启用 ADB 路径添加开机自启 ADB 的方法提示","ents":[["url",0,67]],"media":{"type":"webpage","url":"https://github.com/MlgmXyysd/openadb_MU5250/blob/master/openadb.php","site":"GitHub","title":"openadb_MU5250/openadb.php at master · MlgmXyysd/openadb_MU5250","desc":"ZTE 5G Mobile Wi-Fi U60 Pro MU5250 Debug Port Enabler - MlgmXyysd/openadb_MU5250"},"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1798116720},"reacts":[["❤",2]],"views":1037},
+{"id":1001694,"date":1798116724,"from":-1001231173515,"text":"https://github.com/MlgmXyysd/openadb_MU5250/blob/master/openadb.php\n\n更新了一下 ZTE U60 Pro 的 ADB 脚本：\n- 优化请求格式\n- 修复部分版本固件获取 sault 失败的问题（启用 cookie）\n- 新增 B28 及更新版本（最新 B31 测试支持）开机自启 ADB 的路径\n- 为旧版临时启用 ADB 路径添加开机自启 ADB 的方法提示","ents":[["url",0,67]],"media":{"type":"webpage","url":"https://github.com/MlgmXyysd/openadb_MU5250/blob/master/openadb.php","site":"GitHub","title":"openadb_MU5250/openadb.php at master · MlgmXyysd/openadb_MU5250","desc":"ZTE 5G Mobile Wi-Fi U60 Pro MU5250 Debug Port Enabler - MlgmXyysd/openadb_MU5250"},"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1798116720},"reacts":[["❤",2]],"views":1092},
 {"id":1001695,"date":1798116840,"from":630770197,"text":"刚经历过，比买硬盘还贵😭","reply":{"id":1001241,"from":868035986,"text":"已经降了，但现在幅度不大。。话说备份个人数据，买个机械大盘也不算贵。。但凡经历过一次数据恢复的价格毒打…"}},
 {"id":1001696,"date":1798117394,"from":868035986,"text":"恢复数据4000起，开盘费就400","reply":{"id":1001695,"from":630770197,"text":"刚经历过，比买硬盘还贵😭"}},
 {"id":1001697,"date":1798117461,"from":8889274244,"text":"This looks like a proper lifesaver for those ZTE devices.","reply":{"id":1001694,"from":-1001231173515,"text":"https://github.com/MlgmXyysd/openadb_MU5250/blob/master/openadb.php  更新了一下 ZTE U60 Pro 的 ADB 脚本： - 优化请求格式 - 修复部分版本固件获取 s"}},
@@ -146,7 +146,7 @@
 {"id":1001803,"date":1798121333,"from":955821087,"text":"没亩成真","fwd":{"name":"Just Paper","date":1798121313}},
 {"id":1001804,"date":1798121359,"from":891951610,"media":{"type":"sticker","size":229440,"mime":"video/webm","w":512,"h":512,"dur":3,"emoji":"🌟","file":"chats/-1001158333230/media/2026-12/1001800/1001804.webm"}},
 {"id":1001805,"date":1798121543,"from":5583305498,"text":"@XAVIERLU0105","ents":[["mention",0,13]]},
-{"id":1001806,"date":1798121544,"from":5583305498,"text":"更正：\n\n土耳其区仍然可以订阅 Google One AI 服务，但里面不包含反重力权益，即无法在反重力里获得高阶模型和更高的配额。\n\n蓝点网原文已更新。","ents":[["b",0,3]],"fwd":{"name":"蓝点网订阅频道","date":1796353140},"views":4051},
+{"id":1001806,"date":1798121544,"from":5583305498,"text":"更正：\n\n土耳其区仍然可以订阅 Google One AI 服务，但里面不包含反重力权益，即无法在反重力里获得高阶模型和更高的配额。\n\n蓝点网原文已更新。","ents":[["b",0,3]],"fwd":{"name":"蓝点网订阅频道","date":1796353140},"views":4055},
 {"id":1001807,"date":1798121554,"from":5583305498,"text":"就它这个更正也是错的"},
 {"id":1001808,"date":1798121560,"from":7792122255,"media":{"type":"sticker","size":27840,"mime":"image/webp","w":512,"h":512,"emoji":"🐧","file":"chats/-1001158333230/media/2026-12/1001800/1001808.webp"}},
 {"id":1001809,"date":1798121561,"from":1541031247,"media":{"type":"sticker","size":49682,"mime":"image/webp","w":512,"h":512,"emoji":"😅","file":"chats/-1001158333230/media/2026-12/1001800/1001809.webp"}},
@@ -161,5 +161,5 @@
 {"id":1001818,"date":1798122168,"from":7792122255,"text":"一加版本的相册新增 OPPO 广告 sdk"},
 {"id":1001819,"date":1798122292,"from":7792122255,"media":{"type":"photo","w":1163,"h":2560,"size":247208,"file":"chats/-1001158333230/media/2026-12/1001800/1001819.jpg"}},
 {"id":1001820,"date":1798123250,"from":5207934356,"text":"No deleted account found from 3603 scanned users from this group 🚫👻","ents":[["code",30,4]]},
-{"id":1001821,"date":1798124301,"from":5324653156,"text":"群聊电话就很猛的，一个人点错好像全群连坐，我就经常被call","reacts":[["😁",1],["🤯",1]],"reply":{"id":1001483,"from":648806410,"text":"QQ 这电话功能死妈了"}}
+{"id":1001821,"date":1798124301,"from":5324653156,"text":"群聊电话就很猛的，一个人点错好像全群连坐，我就经常被call","reacts":[["😁",2],["🤯",1]],"reply":{"id":1001483,"from":648806410,"text":"QQ 这电话功能死妈了"}}
 ]
