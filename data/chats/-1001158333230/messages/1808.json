@@ -350,5 +350,16 @@
 {"id":1002007,"date":1798191982,"from":6565455016,"text":"拆个后盖而已","reply":{"id":1002005,"from":1541031247,"text":"大修了"}},
 {"id":1002008,"date":1798192003,"from":1541031247,"text":"拆了+飞线不就是大修嘛"},
 {"id":1002009,"date":1798192014,"from":6133612581,"text":"看到17pm也这么卡我就放心了","edit":1798192054,"reply":{"id":1001984,"from":6565455016,"text":"[视频]"}},
-{"id":1002010,"date":1798192033,"from":1541031247,"text":"他这是17pm","reacts":[["😁",1]]}
+{"id":1002010,"date":1798192033,"from":1541031247,"text":"他这是17pm","reacts":[["😁",1]]},
+{"id":1002011,"date":1798192662,"from":648806410,"text":"洗地机","reply":{"id":1001887,"from":5799965478,"text":"@MlgmXyysd misrc现在还抠门么 不会是还是牙刷头吧（"}},
+{"id":1002012,"date":1798192714,"from":5941219849,"text":"录像是 30 帧🤨","reply":{"id":1002009,"from":6133612581,"text":"看到17pm也这么卡我就放心了"}},
+{"id":1002013,"date":1798192734,"from":5799965478,"text":"6","reply":{"id":1002011,"from":648806410,"text":"洗地机"}},
+{"id":1002014,"date":1798192740,"from":5799965478,"text":"不能折现么"},
+{"id":1002015,"date":1798192742,"from":5799965478,"text":"那么坏"},
+{"id":1002016,"date":1798192779,"from":5799965478,"text":"ta的那个洞带来的吗","reply":{"id":1002011,"from":648806410,"text":"洗地机"}},
+{"id":1002017,"date":1798192802,"from":5799965478,"text":"我这个危害程度低一点 但也……"},
+{"id":1002018,"date":1798193016,"from":5941219849,"text":"谷歌早就在做了，微软的 Chromium 开发者写博客引用过内部的 iOS Chromium 性能数据，这么多年就没有哪个谷歌员工“不小心”把 ipa 分享出来吗🤨\nhttps://www.theregister.com/2023/02/03/googles_chromium_ios/","ents":[["url",84,60]],"media":{"type":"webpage","url":"https://theregister.com/2023/02/03/googles_chromium_ios","site":"The Register","title":"Google works on Blink-based iOS browser contrary to Apple's WebKit rule","desc":"Chocolate Factory insists project is an internal testing tool, isn't extending middle finger at Cupertino"},"edit":1798193073,"reply":{"id":1001970,"from":6565455016,"text":"有没有一种可能，我现在移植的是满血Chromium"}},
+{"id":1002019,"date":1798193103,"from":6565455016,"text":"我可以不小心分享一下（","reply":{"id":1002018,"from":5941219849,"text":"谷歌早就在做了，微软的 Chromium 开发者写博客引用过内部的 iOS Chromium 性能数据，这么多年就没有哪个谷歌员工“不小心”把 ipa 分享出来吗🤨 https://www.theregister.com/2023/02/0"}},
+{"id":1002020,"date":1798193106,"from":6565455016,"media":{"type":"sticker","size":27104,"mime":"image/webp","w":512,"h":512,"emoji":"🦾","file":"chats/-1001158333230/media/2026-12/1002000/1002020.webp"}},
+{"id":1002021,"date":1798193108,"from":1794475072,"text":"IPA不是apk，直接分享意义不大。开发测试签名需要注册udid，一般获取udid需要物理接触，或者发布描述文件。","reply":{"id":1002018,"from":5941219849,"text":"谷歌早就在做了，微软的 Chromium 开发者写博客引用过内部的 iOS Chromium 性能数据，这么多年就没有哪个谷歌员工“不小心”把 ipa 分享出来吗🤨 https://www.theregister.com/2023/02/0"}}
 ]
