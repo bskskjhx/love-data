@@ -63,7 +63,7 @@
 {"id":1002733,"date":1798298944,"from":955821087,"text":"还能指望国军能打成什么样"},
 {"id":1002734,"date":1798298950,"from":868035986,"text":"闲鱼上有人找我，先下了"},
 {"id":1002735,"date":1798298974,"from":955821087,"text":"大把人天天笑解放军无实战，那国军难道有实战吗"},
-{"id":1002736,"date":1798298996,"from":7792122255,"text":"中国游客微信谈“海参崴是中国领土”遭俄罗斯罚款\n\n一名中国游客在俄罗斯符拉迪沃斯托克（海参崴）旅游时，因在微信发布影片称当地为“历史上的中国领土”而被俄法院以“煽动仇恨”为由罚款1万卢布（约818元人民币）。12月10日，符拉迪沃斯托克列宁区法院裁定该男子违反行政违法法典。俄方专家鉴定指出，该影片试图通过领土问题激发中国人的民族情绪并将当地俄居民描述为“占领者”。\n\n法院认定影片虽发布在微信，但因可供不特定人数观看，属于公开传播。该男子在庭上承认违规并表示悔意，法院将其认错情节列为从轻处罚因素。截至发稿，中国官方尚未就此事公开表态。\n\n—— BBC News 中文","ents":[["b",0,23],["a",274,11,"https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/simp.amp"]],"fwd":{"name":"风向旗参考快讯","date":1798293313},"reacts":[["😁",3]],"views":11430},
+{"id":1002736,"date":1798298996,"from":7792122255,"text":"中国游客微信谈“海参崴是中国领土”遭俄罗斯罚款\n\n一名中国游客在俄罗斯符拉迪沃斯托克（海参崴）旅游时，因在微信发布影片称当地为“历史上的中国领土”而被俄法院以“煽动仇恨”为由罚款1万卢布（约818元人民币）。12月10日，符拉迪沃斯托克列宁区法院裁定该男子违反行政违法法典。俄方专家鉴定指出，该影片试图通过领土问题激发中国人的民族情绪并将当地俄居民描述为“占领者”。\n\n法院认定影片虽发布在微信，但因可供不特定人数观看，属于公开传播。该男子在庭上承认违规并表示悔意，法院将其认错情节列为从轻处罚因素。截至发稿，中国官方尚未就此事公开表态。\n\n—— BBC News 中文","ents":[["b",0,23],["a",274,11,"https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/simp.amp"]],"fwd":{"name":"风向旗参考快讯","date":1798293313},"reacts":[["😁",3]],"views":11482},
 {"id":1002737,"date":1798299019,"from":7792122255,"text":"评论区在阴阳怪气什么"},
 {"id":1002738,"date":1798299022,"from":1025720835,"text":"我手机有乌克兰语输入法被俄罗斯士兵问过"},
 {"id":1002739,"date":1798299025,"from":1025720835,"text":"真的"},
@@ -220,5 +220,10 @@
 {"id":1002891,"date":1798349486,"from":5799965478,"text":"还有这限制……"},
 {"id":1002892,"date":1798349490,"from":5799965478,"text":"Note: This platform is for international white hats. White hats from Mainland China must submit reports to the Xiaomi Security Center via https://sec.xiaomi.com/","ents":[["url",138,23]]},
 {"id":1002893,"date":1798349495,"from":5799965478,"text":"https://hackerone.com/xiaomi?type=team","ents":[["url",0,38]],"media":{"type":"webpage","url":"https://hackerone.com/xiaomi?type=team","site":"HackerOne","title":"Xiaomi - Bug Bounty Program | HackerOne","desc":"The Xiaomi Bug Bounty Program enlists the help of the hacker community at HackerOne to make Xiaomi more secure. HackerOne is the #1 hacker-powered security platform, helping organizations find and fix critical vulnerabilities before they can be criminally exploited."}},
-{"id":1002894,"date":1798349506,"from":5799965478,"text":"日不知道怎么写报告啊"}
+{"id":1002894,"date":1798349506,"from":5799965478,"text":"日不知道怎么写报告啊"},
+{"id":1002895,"date":1798351674,"from":648806410,"text":"谁还手动写啊，让 ai 写","reply":{"id":1002894,"from":5799965478,"text":"日不知道怎么写报告啊"}},
+{"id":1002896,"date":1798351699,"from":648806410,"text":"防御龙又开始了","media":{"type":"photo","w":391,"h":77,"size":7097,"file":"chats/-1001158333230/media/2026-12/1002800/1002896.jpg"},"reacts":[["😁",1]]},
+{"id":1002897,"date":1798351974,"from":6565455016,"text":"这个东西可以被专线的黑洞速度干扰（","reply":{"id":1002888,"from":1405951570,"text":"走的是代理但也差不多能拿到一个位置"}},
+{"id":1002898,"date":1798352079,"from":7971024650,"media":{"type":"photo","w":590,"h":1280,"size":111896,"file":"chats/-1001158333230/media/2026-12/1002800/1002898.jpg"}},
+{"id":1002899,"date":1798352084,"from":7971024650,"text":"这也不太行"}
 ]
