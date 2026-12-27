@@ -298,5 +298,6 @@
 {"id":1002971,"date":1798373752,"from":609517172,"text":"Reported Ian g [6458534050] to admins.​​​​​","ents":[["mname",9,5,6458534050],["code",16,10],["mname",38,1,6114970732],["mname",39,1,1571950464],["mname",40,1,648806410],["mname",41,1,5738024493],["mname",42,1,701955158]],"reply":{"id":1002969,"from":6458534050,"text":"This is an unauthorized copy of Re: TeleVIP — its features are turned off here. https://github.com/Dream1Works/Re-TeleVI"}},
 {"id":1002972,"date":1798374824,"from":648806410,"media":{"type":"gif","size":98886,"mime":"video/mp4","w":266,"h":184,"dur":3,"file":"chats/-1001158333230/media/2026-12/1002800/1002972.mp4","thumb":"chats/-1001158333230/media/2026-12/1002800/1002972_thumb.jpg"},"reply":{"id":1002967,"from":5799965478,"text":"[图片] 你妈"}},
 {"id":1002973,"date":1798375158,"from":7136246847,"text":"6"},
-{"id":1002974,"date":1798375363,"from":594317380,"text":"（摸摸","reply":{"id":1002973,"from":7136246847,"text":"6"}}
+{"id":1002974,"date":1798375363,"from":594317380,"text":"（摸摸","reply":{"id":1002973,"from":7136246847,"text":"6"}},
+{"id":1002975,"date":1798375694,"from":648806410,"text":"Wish 出来一个 YubiKey+Debug Probe(UART+SWD+I2C+外置卡离线记录)","media":{"type":"photo","w":1080,"h":1920,"size":216098,"file":"chats/-1001158333230/media/2026-12/1002800/1002975.jpg"},"fwd":{"name":"Yuze Wu 🐱 | 女子大学生 | 喵！","date":1798375678}}
 ]
