@@ -257,7 +257,7 @@
 {"id":1003430,"date":1798472276,"from":609517172,"text":"Hey there Box, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
 {"id":1003431,"date":1798472985,"from":9140903613,"svc":{"type":"join"}},
 {"id":1003432,"date":1798472985,"from":609517172,"text":"Hey there Ryan_m, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
-{"id":1003433,"date":1798475640,"from":-1001231173515,"text":"https://x.com/addyosmani/status/2137276318526148657\n\nANTHROP/C 承认在 Claude Code Desktop 中窃取大量用户信息（原贴详细描述了涉及的信息范围），并称已关闭该“测试”","ents":[["url",0,51]],"media":{"type":"webpage","url":"https://x.com/addyosmani/status/2137276318526148657","site":"X (formerly Twitter)","title":"Addy Osmani (@addyosmani) on X","desc":"This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. \n\nIt didn’t read your chats and we’ve turned off…"},"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1798475637},"reacts":[["😁",33],["🤣",14],["🤡",9],["🔥",2],["🍌",1]],"views":1554},
+{"id":1003433,"date":1798475640,"from":-1001231173515,"text":"https://x.com/addyosmani/status/2137276318526148657\n\nANTHROP/C 承认在 Claude Code Desktop 中窃取大量用户信息（原贴详细描述了涉及的信息范围），并称已关闭该“测试”","ents":[["url",0,51]],"media":{"type":"webpage","url":"https://x.com/addyosmani/status/2137276318526148657","site":"X (formerly Twitter)","title":"Addy Osmani (@addyosmani) on X","desc":"This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. \n\nIt didn’t read your chats and we’ve turned off…"},"fwd":{"name":"不靠谱的喵(>^ω^<) #CatGPT","date":1798475637},"reacts":[["😁",33],["🤣",14],["🤡",9],["🔥",2],["🍌",1]],"views":1559},
 {"id":1003434,"date":1798475739,"from":5055666067,"svc":{"type":"join"}},
 {"id":1003435,"date":1798475739,"from":609517172,"text":"Hey there Kol a, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
 {"id":1003436,"date":1798476203,"from":8431219261,"svc":{"type":"join"}},
@@ -265,7 +265,7 @@
 {"id":1003438,"date":1798476311,"from":1404152378,"text":"很正常。其他家都这么干了，还为了名誉都开源了自己的Harness，唯独A\\这么干还不会开源Claude Code","edit":1798476326},
 {"id":1003439,"date":1798476328,"from":8431219261,"text":"香港机还有没有正常运行的"},
 {"id":1003440,"date":1798476343,"from":8431219261,"media":{"type":"sticker","size":53462,"mime":"video/webm","w":512,"h":512,"dur":3,"emoji":"🌟","file":"chats/-1001158333230/media/2026-12/1003400/1003440.webm"}},
-{"id":1003441,"date":1798477146,"from":331875747,"text":"Long time no see, are you guys alive ?🙂","fwd":{"name":"PixelExperience","date":1798476077},"views":6824},
+{"id":1003441,"date":1798477146,"from":331875747,"text":"Long time no see, are you guys alive ?🙂","fwd":{"name":"PixelExperience","date":1798476077},"views":6840},
 {"id":1003442,"date":1798477364,"from":133563415,"svc":{"type":"join"}},
 {"id":1003443,"date":1798477365,"from":609517172,"text":"Hey there Aaa, and welcome to 沙雕羊村复读机 - Games 🐱 | 老年表演娱乐中心 | 米米 GPT! How are you?"},
 {"id":1003444,"date":1798478253,"from":1015677791,"svc":{"type":"join"}},
@@ -353,5 +353,10 @@
 {"id":1003533,"date":1798531123,"from":7792122255,"text":"好像有第三方抖音"},
 {"id":1003534,"date":1798531134,"from":6133612581,"text":"奶龙正在封锁你的账号","reply":{"id":1003525,"from":7792122255,"text":"[图片] 我们不说，科技平权 我们说：独裁者，晚安！  ▎Source"}},
 {"id":1003535,"date":1798531736,"from":7937742349,"text":"vivo iqoo qc 全系列秒开d"},
-{"id":1003536,"date":1798531986,"from":5799965478,"text":"这个现在修了么","reply":{"id":991840,"from":-1001231173515,"text":"📎 v1v0_unlock_NekoYuzu.zip 由于 v1v0 的安全中心关闭漏洞提交入口了，这次就公开一下原理吧  vivo 机器的一个禁止调试的 efuse (CP_INV_NONINV_DEBUG_FUSE) 没有被烧断，导致 "}}
+{"id":1003536,"date":1798531986,"from":5799965478,"text":"这个现在修了么","reply":{"id":991840,"from":-1001231173515,"text":"📎 v1v0_unlock_NekoYuzu.zip 由于 v1v0 的安全中心关闭漏洞提交入口了，这次就公开一下原理吧  vivo 机器的一个禁止调试的 efuse (CP_INV_NONINV_DEBUG_FUSE) 没有被烧断，导致 "}},
+{"id":1003537,"date":1798532574,"from":594317380,"text":"奶龙正在封锁你的账号","fwd":{"name":"qgmzmy","date":1798531134}},
+{"id":1003538,"date":1798532586,"from":594317380,"text":"马上就死","media":{"type":"photo","w":2560,"h":786,"size":106322,"file":"chats/-1001158333230/media/2026-12/1003400/1003538.jpg"},"fwd":{"name":"People11","date":1798392439},"reacts":[["🤯",1]]},
+{"id":1003539,"date":1798532725,"from":1312105710,"media":{"type":"sticker","size":20108,"mime":"image/webp","w":512,"h":512,"emoji":"😄","file":"chats/-1001158333230/media/2026-12/1003400/1003539.webp"}},
+{"id":1003540,"date":1798532757,"from":648806410,"text":"GPT 炸嘞","media":{"type":"photo","w":421,"h":39,"size":4374,"file":"chats/-1001158333230/media/2026-12/1003400/1003540.jpg"},"fwd":{"name":"Yuze Wu 🐱 | 女子大学生 | 喵！","date":1798532718}},
+{"id":1003541,"date":1798532791,"from":648806410,"text":"对，回锁就行了","reply":{"id":1003513,"from":8095809244,"text":"话说已解锁的设备就只能签出带有orange标识的keybox了吗"}}
 ]
