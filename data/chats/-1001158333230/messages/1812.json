@@ -211,7 +211,7 @@
 {"id":1003893,"date":1798640222,"from":8095809244,"text":"你读都读不了"},
 {"id":1003894,"date":1798640225,"from":8095809244,"text":"写更别谈了"},
 {"id":1003895,"date":1798640226,"from":8624028502,"text":"自己只负责发文件，测试让用户测","reply":{"id":1003891,"from":8624028502,"text":"除非你这个测试方法是华为的问界"}},
-{"id":1003896,"date":1798640233,"from":5387688024,"text":"u can check how mtk lk set the protection on some protected area such as current slot"},
+{"id":1003896,"date":1798640233,"from":5387688024,"text":"u can check how mtk lk set the protection on some protected area such as current slot","reacts":[["👍",1]]},
 {"id":1003897,"date":1798640239,"from":8624028502,"media":{"type":"sticker","size":86014,"mime":"video/webm","w":512,"h":512,"dur":3,"emoji":"🤩","file":"chats/-1001158333230/media/2026-12/1003800/1003897.webm"}},
 {"id":1003898,"date":1798640263,"from":8095809244,"text":"舞缇娜 你连dd语法都没搞懂就别跟我谈这些了....","ents":[["mname",0,3,8624028502]]},
 {"id":1003900,"date":1798640281,"from":8095809244,"text":"读都不读不了"},
@@ -374,5 +374,6 @@
 {"id":1004061,"date":1798642720,"from":707953138,"media":{"type":"sticker","size":43879,"mime":"video/webm","w":512,"h":512,"dur":1,"emoji":"😅","file":"chats/-1001158333230/media/2026-12/1004000/1004061.webm"}},
 {"id":1004062,"date":1798642748,"from":707953138,"text":"请xQc上身"},
 {"id":1004063,"date":1798644194,"from":868035986,"text":"当时听这首歌的时候，群里那个撸咪咪正撸咪咪呢","media":{"type":"photo","w":800,"h":1280,"size":141455,"file":"chats/-1001158333230/media/2026-12/1004000/1004063.jpg"}},
-{"id":1004064,"date":1798644475,"from":5799965478,"text":"还真是 我记得mtk就这么做了","reply":{"id":1003875,"from":5387688024,"text":"不如直接设置ufs otp protect"}}
+{"id":1004064,"date":1798644475,"from":5799965478,"text":"还真是 我记得mtk就这么做了","reply":{"id":1003875,"from":5387688024,"text":"不如直接设置ufs otp protect"}},
+{"id":1004065,"date":1798644485,"from":5799965478,"text":"真的能防"}
 ]
